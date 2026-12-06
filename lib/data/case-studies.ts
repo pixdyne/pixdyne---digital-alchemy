@@ -867,43 +867,48 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
     seoTitle: 'Zhonghua International Medicine — Website Redesign',
     seoDescription:
       'A bilingual home page redesign for a Melbourne Chinese medicine supplier, opening on the herbs with products, clients and contact below. Design preview by Pixdyne.',
-    img: '/projects/ZHMedicine_After_Home.webp',
+    img: '/projects/ZHMedicine_Cover_After.webp',
     // "Before" = the live site as captured 2026-12-06.
     beforeAfter: [
       {
         label: 'Home page',
-        before: '/projects/ZHMedicine_Before_Home.webp',
-        after: '/projects/ZHMedicine_After_Home.webp',
+        before: '/projects/ZHMedicine_Cover_Before.webp',
+        after: '/projects/ZHMedicine_Cover_After.webp',
+        height: 900,
         beforeAlt: 'Zhonghua International Medicine home page before the redesign: a headline and paragraph beside a photograph of dried herbs',
         afterAlt: 'Zhonghua International Medicine home page after the redesign: a full-screen photograph of dried herbs with a line drawing of the plant over it'
       },
       {
         label: 'Products',
-        before: '/projects/ZHMedicine_Before_Offer.webp',
-        after: '/projects/ZHMedicine_After_Offer.webp',
+        before: '/projects/ZHMedicine_Range_Before.webp',
+        after: '/projects/ZHMedicine_Range_After.webp',
+        height: 925,
         beforeAlt: 'Products section before the redesign: three text cards for raw herbs, granules and wellness products',
         afterAlt: 'Products section after the redesign: three photographs for raw herbs, granules and Herb Sense, with the number of products on each'
       },
       {
         label: 'Who we serve',
-        before: '/projects/ZHMedicine_Before_Clients.webp',
-        after: '/projects/ZHMedicine_After_Clients.webp',
+        before: '/projects/ZHMedicine_Serve_Before.webp',
+        after: '/projects/ZHMedicine_Serve_After.webp',
+        height: 969,
         beforeAlt: 'Who we serve section before the redesign: six small cards in two rows',
         afterAlt: 'Who we serve section after the redesign: six client types as a numbered list with a line to apply as a partner'
       },
       {
         label: 'Closing statement',
-        before: '/projects/ZHMedicine_Before_Closing.webp',
-        after: '/projects/ZHMedicine_After_Closing.webp',
+        before: '/projects/ZHMedicine_Statement_Before.webp',
+        after: '/projects/ZHMedicine_Statement_After.webp',
+        height: 791,
         beforeAlt: 'Closing statement before the redesign: a centred heading and paragraph on a plain ground',
         afterAlt: 'Closing statement after the redesign: the same words set over a photograph of herbs, with a button to apply as a partner'
       },
       {
-        label: 'Contact',
-        before: '/projects/ZHMedicine_Before_Contact.webp',
-        after: '/projects/ZHMedicine_After_Contact.webp',
-        beforeAlt: 'Contact details before the redesign: address, email, phone and hours in the page footer',
-        afterAlt: 'Contact section after the redesign: the email address with buttons to email, call or apply, beside a card with address, phone and hours'
+        label: 'Contact and footer',
+        before: '/projects/ZHMedicine_Reach_Before.webp',
+        after: '/projects/ZHMedicine_Reach_After.webp',
+        height: 1076,
+        beforeAlt: 'End of the home page before the redesign: the closing statement, then address, email, phone and hours in the footer',
+        afterAlt: 'End of the home page after the redesign: a contact section with buttons to email, call or apply beside a card with address, phone and hours, then the footer'
       }
     ],
     cardSize: 'small'
@@ -928,57 +933,64 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
     seoTitle: 'Neway Works — Website Redesign',
     seoDescription:
       'A one-page website redesign for Neway Works, maker of lockable drawer systems for dual-cab utes: range, vehicle fit and dealers. Design preview by Pixdyne.',
-    img: '/projects/NewayWorks_After_Cover.webp',
+    img: '/projects/NewayWorks_Home_After.webp',
     // "Before" = the live site as captured 2026-12-06.
     beforeAfter: [
       {
         label: 'Home page',
-        before: '/projects/NewayWorks_Before_Home.webp',
-        after: '/projects/NewayWorks_After_Cover.webp',
+        before: '/projects/NewayWorks_Home_Before.webp',
+        after: '/projects/NewayWorks_Home_After.webp',
+        height: 900,
         beforeAlt: 'Neway Works home page before the redesign: a banner with a drawer system on the left and a headline on the right',
         afterAlt: 'Neway Works home page after the redesign: the headline The vault for your ute above the drawer system with its parts labelled'
       },
       {
         label: 'Product range',
-        before: '/projects/NewayWorks_Before_Range.webp',
-        after: '/projects/NewayWorks_After_Range.webp',
-        beforeAlt: 'Product range before the redesign: two small product thumbnails under a heading',
-        afterAlt: 'Product range after the redesign: three drawer systems side by side with their names and drawer counts'
-      },
-      {
-        label: 'Vehicle fit',
-        before: '/projects/NewayWorks_Before_Vehicle.webp',
-        after: '/projects/NewayWorks_After_Fit.webp',
-        beforeAlt: 'Vehicle check before the redesign: four dropdown menus for make, model, body type and year',
-        afterAlt: 'Vehicle check after the redesign: a list of dual-cab utes with the selected ute pictured beside it'
+        before: '/projects/NewayWorks_Systems_Before.webp',
+        after: '/projects/NewayWorks_Systems_After.webp',
+        height: 1710,
+        beforeAlt: 'Product range before the redesign: two small product thumbnails, then a newsletter form and the footer',
+        afterAlt: 'Product range after the redesign: five drawer systems and the drawer modules as six cards with names and prices'
       },
       {
         label: 'Single drawers',
-        before: '/projects/NewayWorks_Before_Drawer.webp',
-        after: '/projects/NewayWorks_After_Drawer.webp',
+        before: '/projects/NewayWorks_Modules_Before.webp',
+        after: '/projects/NewayWorks_Modules_After.webp',
+        height: 1020,
         beforeAlt: 'Single drawer before the redesign: a product page with one photograph, a price and an enquiry button',
         afterAlt: 'Single drawers after the redesign: two drawer modules beside a table of prices, sizes and weights'
       },
       {
+        label: 'Vehicle fit',
+        before: '/projects/NewayWorks_FindYourUte_Before.webp',
+        after: '/projects/NewayWorks_FindYourUte_After.webp',
+        height: 1361,
+        beforeAlt: 'Vehicle check before the redesign: a page with four dropdown menus for make, model, body type and year',
+        afterAlt: 'Vehicle check after the redesign: fourteen dual-cab utes listed, with the selected ute pictured beside the systems that fit it'
+      },
+      {
         label: 'Installs',
-        before: '/projects/NewayWorks_Before_Installs.webp',
-        after: '/projects/NewayWorks_After_Installs.webp',
-        beforeAlt: 'Install photographs before the redesign: a gallery page with a grid of six photographs',
-        afterAlt: 'Install photographs after the redesign: a section headed In the tub with a band of install photographs'
+        before: '/projects/NewayWorks_Installed_Before.webp',
+        after: '/projects/NewayWorks_Installed_After.webp',
+        height: 1560,
+        beforeAlt: 'Install photographs before the redesign: a gallery page with a banner and a grid of six photographs',
+        afterAlt: 'Install photographs after the redesign: a section headed In the tub with two rows of install photographs'
       },
       {
         label: 'Dealers',
-        before: '/projects/NewayWorks_Before_Dealers.webp',
-        after: '/projects/NewayWorks_After_Dealers.webp',
-        beforeAlt: 'Dealers before the redesign: a distributor locator page with a search field and a map area',
+        before: '/projects/NewayWorks_DealerList_Before.webp',
+        after: '/projects/NewayWorks_DealerList_After.webp',
+        height: 2400,
+        beforeAlt: 'Dealers before the redesign: a distributor locator page with a short scrolling list beside a map area that fails to load',
         afterAlt: 'Dealers after the redesign: twenty-four dealers listed by state with addresses and phone numbers'
       },
       {
         label: 'Enquiry',
-        before: '/projects/NewayWorks_Before_Enquiry.webp',
-        after: '/projects/NewayWorks_After_Enquiry.webp',
+        before: '/projects/NewayWorks_Enquire_Before.webp',
+        after: '/projects/NewayWorks_Enquire_After.webp',
+        height: 1500,
         beforeAlt: 'Enquiry before the redesign: a contact page with a long form',
-        afterAlt: 'Enquiry after the redesign: contact details beside a short enquiry form'
+        afterAlt: 'Enquiry after the redesign: contact details beside a short enquiry form, then the footer'
       }
     ],
     cardSize: 'small'
