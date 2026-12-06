@@ -839,6 +839,164 @@ export const caseStudies: CaseStudyItem[] = [
   },
 ];
 
+// Case studies that are reachable by URL only (`unlisted: true`): redesign
+// previews the owner wants to be able to send as a link before deciding
+// whether to publish them. They are kept out of `caseStudies` on purpose, so
+// every listing helper below (/work, homepage, services pages, sitemap)
+// leaves them out without having to filter. Only the two slug lookups at the
+// foot of this file see them. To publish one, move its entry into
+// `caseStudies` and delete `unlisted`.
+export const unlistedCaseStudies: CaseStudyItem[] = [
+  {
+    id: 'u01',
+    slug: 'zhonghua-international-medicine',
+    unlisted: true,
+    followOnService: 'seo-content',
+    name: 'Zhonghua International Medicine',
+    client: 'Zhonghua International Medicine',
+    category: 'Website Visual Upgrade',
+    year: '2026',
+    services: ['Web Development'],
+    stack: ['English and Chinese', 'Visual redesign'],
+    challenge:
+      "Zhonghua International Medicine supplies Chinese medicine products to practitioners, clinics and herbal pharmacies from Oakleigh South, Melbourne. The existing home page sets a headline and a paragraph of company text beside a single photograph.",
+    solution:
+      "We redesigned the home page in English and Chinese. It opens on the herbs themselves, full screen, with a line drawing of the plant laid over the photograph and one line saying who the business supplies. Below that, the products are shown as photographs with the size of each range on them — 173 raw herbs, 154 granules; the six kinds of clients the business serves become a numbered list; the closing statement sits over a photograph; and contact gets a section of its own in place of a footer line. What is shown here is the design preview; it has not replaced the live site.",
+    shortDescription:
+      'Bilingual home page redesign for a Melbourne Chinese medicine supplier, led by the herbs themselves.',
+    seoTitle: 'Zhonghua International Medicine — Website Redesign',
+    seoDescription:
+      'A bilingual home page redesign for a Melbourne Chinese medicine supplier, opening on the herbs with products, clients and contact below. Design preview by Pixdyne.',
+    img: '/projects/ZHMedicine_Cover_After.webp',
+    // "Before" = the live site as captured 2026-12-06.
+    beforeAfter: [
+      {
+        label: 'Home page',
+        before: '/projects/ZHMedicine_Cover_Before.webp',
+        after: '/projects/ZHMedicine_Cover_After.webp',
+        height: 900,
+        beforeAlt: 'Zhonghua International Medicine home page before the redesign: a headline and paragraph beside a photograph of dried herbs',
+        afterAlt: 'Zhonghua International Medicine home page after the redesign: a full-screen photograph of dried herbs with a line drawing of the plant over it'
+      },
+      {
+        label: 'Products',
+        before: '/projects/ZHMedicine_Range_Before.webp',
+        after: '/projects/ZHMedicine_Range_After.webp',
+        height: 925,
+        beforeAlt: 'Products section before the redesign: three text cards for raw herbs, granules and wellness products',
+        afterAlt: 'Products section after the redesign: three photographs for raw herbs, granules and Herb Sense, with the number of products on each'
+      },
+      {
+        label: 'Who we serve',
+        before: '/projects/ZHMedicine_Serve_Before.webp',
+        after: '/projects/ZHMedicine_Serve_After.webp',
+        height: 969,
+        beforeAlt: 'Who we serve section before the redesign: six small cards in two rows',
+        afterAlt: 'Who we serve section after the redesign: six client types as a numbered list with a line to apply as a partner'
+      },
+      {
+        label: 'Closing statement',
+        before: '/projects/ZHMedicine_Statement_Before.webp',
+        after: '/projects/ZHMedicine_Statement_After.webp',
+        height: 791,
+        beforeAlt: 'Closing statement before the redesign: a centred heading and paragraph on a plain ground',
+        afterAlt: 'Closing statement after the redesign: the same words set over a photograph of herbs, with a button to apply as a partner'
+      },
+      {
+        label: 'Contact and footer',
+        before: '/projects/ZHMedicine_Reach_Before.webp',
+        after: '/projects/ZHMedicine_Reach_After.webp',
+        height: 1076,
+        beforeAlt: 'End of the home page before the redesign: the closing statement, then address, email, phone and hours in the footer',
+        afterAlt: 'End of the home page after the redesign: a contact section with buttons to email, call or apply beside a card with address, phone and hours, then the footer'
+      }
+    ],
+    cardSize: 'small'
+  },
+  {
+    id: 'u02',
+    slug: 'neway-works',
+    unlisted: true,
+    followOnService: 'seo-content',
+    name: 'Neway Works',
+    client: 'Neway Works',
+    category: 'Website Visual Upgrade',
+    year: '2026',
+    services: ['Web Development'],
+    stack: ['English and Chinese', 'Product range', 'Visual redesign'],
+    challenge:
+      "Neway Works designs and engineers lockable drawer systems for dual-cab utes in Australia. The existing site spreads the story over separate pages: a banner and product thumbnails on the home page, a vehicle check behind four dropdown menus, a photo gallery, a distributor locator and a contact form.",
+    solution:
+      "We redesigned the site around the product and brought it onto one page. It opens on the drawer system itself with its parts called out — the 1.5 mm steel frame, the keyed slam latch, the 8 mm marine carpet — and the key figures in a row underneath. Further down, the five systems sit side by side so they can be compared; the single drawer modules are set out as a table of prices, sizes and weights; a section called Find your ute lists the fourteen dual cabs the systems fit in place of the dropdown menus; twenty-one installs are shown as photographs; the twenty-four dealers are listed by state; and the page ends in an enquiry form. It is in English and Chinese. What is shown here is the design preview; it has not replaced the live site.",
+    shortDescription:
+      'Redesign for an Australian ute drawer-system maker — the product, its parts and the utes it fits on one page.',
+    seoTitle: 'Neway Works — Website Redesign',
+    seoDescription:
+      'A one-page website redesign for Neway Works, maker of lockable drawer systems for dual-cab utes: range, vehicle fit and dealers. Design preview by Pixdyne.',
+    img: '/projects/NewayWorks_Home_After.webp',
+    // "Before" = the live site as captured 2026-12-06.
+    beforeAfter: [
+      {
+        label: 'Home page',
+        before: '/projects/NewayWorks_Home_Before.webp',
+        after: '/projects/NewayWorks_Home_After.webp',
+        height: 900,
+        beforeAlt: 'Neway Works home page before the redesign: a banner with a drawer system on the left and a headline on the right',
+        afterAlt: 'Neway Works home page after the redesign: the headline The vault for your ute above the drawer system with its parts labelled'
+      },
+      {
+        label: 'Product range',
+        before: '/projects/NewayWorks_Systems_Before.webp',
+        after: '/projects/NewayWorks_Systems_After.webp',
+        height: 1710,
+        beforeAlt: 'Product range before the redesign: two small product thumbnails, then a newsletter form and the footer',
+        afterAlt: 'Product range after the redesign: five drawer systems and the drawer modules as six cards with names and prices'
+      },
+      {
+        label: 'Single drawers',
+        before: '/projects/NewayWorks_Modules_Before.webp',
+        after: '/projects/NewayWorks_Modules_After.webp',
+        height: 1020,
+        beforeAlt: 'Single drawer before the redesign: a product page with one photograph, a price and an enquiry button',
+        afterAlt: 'Single drawers after the redesign: two drawer modules beside a table of prices, sizes and weights'
+      },
+      {
+        label: 'Vehicle fit',
+        before: '/projects/NewayWorks_FindYourUte_Before.webp',
+        after: '/projects/NewayWorks_FindYourUte_After.webp',
+        height: 1361,
+        beforeAlt: 'Vehicle check before the redesign: a page with four dropdown menus for make, model, body type and year',
+        afterAlt: 'Vehicle check after the redesign: fourteen dual-cab utes listed, with the selected ute pictured beside the systems that fit it'
+      },
+      {
+        label: 'Installs',
+        before: '/projects/NewayWorks_Installed_Before.webp',
+        after: '/projects/NewayWorks_Installed_After.webp',
+        height: 1560,
+        beforeAlt: 'Install photographs before the redesign: a gallery page with a banner and a grid of six photographs',
+        afterAlt: 'Install photographs after the redesign: a section headed In the tub with two rows of install photographs'
+      },
+      {
+        label: 'Dealers',
+        before: '/projects/NewayWorks_DealerList_Before.webp',
+        after: '/projects/NewayWorks_DealerList_After.webp',
+        height: 2400,
+        beforeAlt: 'Dealers before the redesign: a distributor locator page with a short scrolling list beside a map area that fails to load',
+        afterAlt: 'Dealers after the redesign: twenty-four dealers listed by state with addresses and phone numbers'
+      },
+      {
+        label: 'Enquiry',
+        before: '/projects/NewayWorks_Enquire_Before.webp',
+        after: '/projects/NewayWorks_Enquire_After.webp',
+        height: 1500,
+        beforeAlt: 'Enquiry before the redesign: a contact page with a long form',
+        afterAlt: 'Enquiry after the redesign: contact details beside a short enquiry form, then the footer'
+      }
+    ],
+    cardSize: 'small'
+  }
+];
+
 export function getAllCaseStudies(): CaseStudyItem[] {
   return caseStudies;
 }
@@ -976,9 +1134,9 @@ export const WEB_BUILD_GROUPS: {
 ];
 
 export function getCaseStudyBySlug(slug: string): CaseStudyItem | undefined {
-  return caseStudies.find((c) => c.slug === slug);
+  return [...caseStudies, ...unlistedCaseStudies].find((c) => c.slug === slug);
 }
 
 export function getCaseStudySlugs(): string[] {
-  return caseStudies.map((c) => c.slug);
+  return [...caseStudies, ...unlistedCaseStudies].map((c) => c.slug);
 }
