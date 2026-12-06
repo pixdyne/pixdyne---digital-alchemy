@@ -1,0 +1,101 @@
+/* Version B: the catalogue and partner pages, re-dressed as printed forms.
+   The markup and behaviour are version A's; only the world changes. */
+
+/* ---------- the cabinet as a printed price list ---------- */
+html.b .cab-head { padding-top: clamp(32px, 5vw, 72px); }
+html.b .cab-head h1 { font: 600 clamp(36px, 4.6vw, 66px)/1.05 var(--serif); color: var(--print); letter-spacing: .02em; }
+html.b .cab-head .title p { font-size: 18px; }
+html.b .cab-head .help { color: var(--soft); }
+html.b .cab-head .help b { color: var(--ink); }
+html.b .cab-head .help .link, html.b .cab-head .help a { color: var(--pen); }
+
+html.b .cats { gap: 10px; }
+html.b .cat { background: var(--paper); color: var(--ink); border-top: 3px double var(--print); box-shadow: 0 10px 20px -16px rgba(20, 30, 20, .4); }
+html.b .cat[data-cat="granules"] { background: var(--slip-green); }
+html.b .cat[data-cat="beads"] { background: var(--slip-yellow); }
+html.b .cat b { font-family: var(--serif); color: var(--print-deep); }
+html.b .cat > span { font-family: var(--serif); color: var(--print); }
+html.b .cat:hover { transform: translateY(-2px); }
+html.b .cat[aria-selected="true"] { color: var(--ink); outline: 2px solid var(--pen); outline-offset: -2px; }
+html.b .cat[aria-selected="true"] > span { color: var(--pen); }
+
+html.b .tools-row input[type="search"] { background: var(--paper); border-bottom: 1px solid var(--rule); font-family: var(--hand); color: var(--pen); font-size: 21px; }
+html.b .tools-row input[type="search"]::placeholder { color: var(--pen-faint); }
+html.b .chip { background: var(--paper); border: 1.5px solid var(--print); color: var(--print-deep); font-family: var(--serif); font-weight: 600; }
+html.b .chip:hover { background: rgba(201, 54, 42, .08); }
+html.b .chip[aria-pressed="true"] { background: var(--print); color: var(--paper); }
+html.b .tools-row select { background: var(--paper); border: 1.5px solid var(--print); color: var(--print-deep); font-family: var(--serif); }
+html.b .result-line { color: var(--soft); font-family: var(--serif); }
+
+/* each herb: its photo on white, its name on a ruled label */
+html.b .spec .tile, html.b .spec .tile.fill-1, html.b .spec .tile.fill-2, html.b .spec .tile.fill-3, html.b .spec .tile.fill-4, html.b .spec .tile.fill-5 { background: var(--paper); }
+html.b .spec { background: var(--paper); padding: 0 0 10px; box-shadow: 0 10px 20px -16px rgba(20, 30, 20, .45); transition: transform .25s cubic-bezier(.2, .8, .2, 1); }
+html.b .spec:hover { transform: translateY(-4px) rotate(-.4deg); }
+html.b .spec .nm { margin: 6px 12px 0; padding-top: 6px; border-top: 1px solid var(--rule); }
+html.b .spec .nm b { font-family: var(--serif); font-weight: 600; color: var(--ink); font-size: 20px; }
+html.b .spec.big .nm b { font-size: 30px; }
+html.b .spec .nm em { color: var(--print-deep); }
+html.b .spec .py { margin: 0 12px; color: var(--soft); }
+html.b .specimens { gap: 26px 14px; }
+
+html.b .gran .intro .tile { background: var(--paper); }
+html.b .gran ol { background: var(--slip-green); padding: 10px 18px; }
+html.b .gran li { border-bottom: 1px solid var(--rule); background: transparent !important; }
+html.b .gran li .gn { font-family: var(--serif); color: var(--ink); font-size: 17px; }
+html.b .gran li .letter { color: var(--print); }
+html.b .gran li button { color: var(--print); border: 1.5px solid var(--print); width: 30px; height: 30px; }
+html.b .gran li button:hover { background: var(--print); color: var(--paper); }
+html.b .beadgrid .spec { background: var(--slip-yellow); }
+
+html.b dialog.herb { background: var(--paper); }
+html.b .herb .tile { background: var(--paper) !important; border-right: 1px solid var(--rule); }
+html.b .herb .info h2 { font: 600 clamp(44px, 4.6vw, 68px)/1 var(--serif); color: var(--ink); letter-spacing: .06em; }
+html.b .herb .info { border-top: 3px double var(--print); }
+html.b .herb dt { color: var(--print); font-weight: 600; }
+html.b .herb .info .close, html.b .herb .nav button { background: var(--paper); border: 1.5px solid var(--print); color: var(--print-deep); font-family: var(--serif); font-weight: 600; }
+html.b .herb [data-dlg-ask] { color: var(--pen); }
+html.b .empty-state { font-family: var(--serif); }
+
+/* ---------- partner: the application as a printed form ---------- */
+html.b .p-hero h1 { font: 600 clamp(36px, 4.6vw, 66px)/1.05 var(--serif); color: var(--print); }
+html.b .p-hero .pic img { box-shadow: 0 16px 30px -18px rgba(0, 0, 0, .45); }
+html.b .steps li a { background: var(--paper); border: 1.5px solid var(--print); color: var(--print-deep); font-family: var(--serif); }
+html.b .steps li + li a::before { content: none; }
+html.b .ptypes label { background: var(--paper); border-bottom: 1px solid var(--rule); }
+html.b .ptypes label:hover { background: #fff; }
+html.b .ptypes label::before { border-radius: 0; border-color: var(--print); background: var(--paper); }
+html.b .ptypes input:checked + label { background: var(--slip-yellow); color: var(--ink); }
+html.b .ptypes input:checked + label .pt-d { color: var(--soft); }
+html.b .ptypes input:checked + label::before {
+  border: 1.5px solid var(--print); background: var(--paper) center / 125% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3.5 12.5c2.2 1.6 3.6 3.4 5 6.2C11.7 11.6 15.6 6.4 21 2.8' fill='none' stroke='%232343a6' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+html.b .ptypes .pt-name { color: var(--print-deep); }
+html.b .ptypes .pt-d { color: var(--soft); }
+html.b .policy { background: var(--paper); border: 4px double var(--print); }
+html.b .policy .figs div { background: var(--slip-yellow); }
+html.b .policy .figs b { color: var(--print-deep); font-family: var(--serif); }
+html.b .policy dt { color: var(--print); }
+html.b .stock figcaption b { font-family: var(--serif); }
+html.b .sheet { min-height: 0; display: block; background: var(--paper); box-shadow: 0 16px 32px -20px rgba(25, 30, 25, .35); }
+html.b #sign.sheet { background: var(--slip-yellow); }
+html.b .sheet-head { display: grid; border-bottom: 3px double var(--print); padding: 0 0 14px; grid-template-columns: 1fr; }
+html.b .sheet-head h2 { color: var(--print); }
+html.b .f label, html.b .f .lab, html.b .f legend { color: var(--print); font-family: var(--serif); }
+html.b .f input:not([type="checkbox"]), html.b .f select { background: transparent; border-bottom: 1px solid var(--rule); font-family: var(--hand); color: var(--pen); font-size: 21px; }
+html.b .f input:focus, html.b .f select:focus { background: rgba(35, 67, 166, .05); border-bottom-color: var(--pen); outline-color: var(--pen); }
+html.b .boxes label { background: transparent; border: 1px solid var(--rule); }
+html.b .f input[type="checkbox"] { accent-color: var(--pen); }
+html.b .sig { width: 100%; height: 180px; background: transparent; border-bottom: 1px solid var(--ink); display: block; }
+html.b .send .msg { color: var(--pen); font-family: var(--hand); font-size: 20px; text-align: left; }
+
+/* version B keeps every block visible by default: no hide-until-scrolled entrances */
+html.b .rise { opacity: 1; transform: none; transition: none; }
+html.b #sign.sheet .decl label, html.b .policy dd { color: var(--ink); }
+
+/* granules on the partner page: the catalogue's own printed list, not a photo of another brand's packaging */
+html.b .stock .slip-list { display: block; aspect-ratio: 4 / 3; background: var(--slip-green); padding: 18px 24px; overflow: hidden; }
+html.b .stock .slip-list ol { list-style: none; margin: 0; padding: 0; border-top: 3px double var(--print); }
+html.b .stock .slip-list li { font: 400 17px/1.2 var(--serif); padding: 9px 0; border-bottom: 1px solid var(--rule); }
+
+/* small vermilion text on coloured slips and the desk uses the deep print for AA contrast */
+html.b #sign.sheet .f label, html.b #sign.sheet .f legend, html.b .cat[data-cat="granules"] > span, html.b .cat[data-cat="beads"] > span, html.b .gran li .letter, html.b .gran li button { color: var(--print-deep); border-color: var(--print-deep); }

@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neway Works | Lockable drawer systems for dual-cab utes</title>
+<meta name="description" content="Neway Works builds lockable galvanised-steel drawer systems for dual-cab utes. Designed and engineered in Australia. Drawer systems from $1,785, sold through 24 dealers.">
+<meta name="theme-color" content="#171717">
+<meta property="og:title" content="Neway Works | The vault for your ute">
+<meta property="og:description" content="Lockable galvanised-steel drawer systems for dual-cab utes. Designed and engineered in Australia.">
+<meta property="og:image" content="assets/img/beam.webp">
+<link rel="icon" href="assets/img/favicon.png">
+<script>
+  document.documentElement.classList.add('js');
+  /* If the animation library never arrives, never leave the door shut. */
+  setTimeout(function () { if (!window.gsap) document.documentElement.classList.add('no-gsap'); }, 3500);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/cut-ds8.webp">
+<link rel="stylesheet" href="css/site.css?v=29bf6847">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- The vault door: shown only while the page unlocks -->
+<div class="door" aria-hidden="true">
+  <div class="door__slab door__slab--l"></div>
+  <div class="door__slab door__slab--r"></div>
+  <div class="door__seam"></div>
+  <div class="door__core">
+    <svg class="dial" viewBox="0 0 240 240" width="240" height="240">
+      <g class="dial__spin">
+        <circle class="dial__ticks" cx="120" cy="120" r="112"/>
+        <circle class="dial__majors" cx="120" cy="120" r="109"/>
+      </g>
+      <circle class="dial__track" cx="120" cy="120" r="92"/>
+      <circle class="dial__arc" cx="120" cy="120" r="92" pathLength="100" transform="rotate(-90 120 120)"/>
+      <g class="dial__bolts">
+        <rect x="118.5" y="14" width="3" height="22"/><rect x="118.5" y="204" width="3" height="22"/>
+        <rect x="14" y="118.5" width="22" height="3"/><rect x="204" y="118.5" width="22" height="3"/>
+      </g>
+    </svg>
+    <p class="door__count"><span id="door-n">000</span></p>
+  </div>
+  <p class="door__meta door__meta--l">Neway Works</p>
+  <p class="door__meta door__meta--r" id="door-status">Authenticating</p>
+</div>
+
+<header class="bar">
+  <a class="bar__logo" href="#top" aria-label="Neway Works, back to top"><img src="assets/img/logo.png" width="162" height="68" alt="Neway Works"></a>
+  <nav class="bar__nav" id="nav" aria-label="Main">
+    <a href="#build">The build</a>
+    <a href="#systems">Systems</a>
+    <a href="#fit">Fit your ute</a>
+    <a href="#installs">Installs</a>
+    <a href="#dealers">Dealers</a>
+  </nav>
+  <div class="bar__end">
+    <div class="lang" role="group" aria-label="Language"><a href="index.html" lang="en" hreflang="en" aria-current="true">EN</a><i></i><a href="zh.html" lang="zh-CN" hreflang="zh-CN">中文</a></div>
+    <a class="btn btn--solid btn--sm" href="#enquire">Enquire</a>
+    <button class="bar__menu" type="button" aria-expanded="false" aria-controls="nav"><span class="vh">Menu</span><i></i><i></i></button>
+  </div>
+  <span class="bar__progress" aria-hidden="true"></span>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero__light" aria-hidden="true"></div>
+  <div class="hero__copy">
+    <div class="hero__main">
+      <p class="tag"><span>NW—01</span>Lockable ute drawer systems</p>
+      <h1 class="hero__title"><span class="line"><span class="line__in">The vault</span></span><span class="line"><span class="line__in">for your ute.</span></span></h1>
+    </div>
+    <div class="hero__side">
+      <p class="hero__lede">Lockable galvanised-steel drawer systems for dual-cab utes. Designed and engineered in Australia.</p>
+      <div class="hero__cta">
+        <a class="btn btn--solid" href="#fit">Find your ute <i aria-hidden="true">→</i></a>
+        <a class="btn btn--ghost" href="#build">See the build</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero__stage"><div class="hero__rise">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <img class="hero__shot hero__shot--closed" src="assets/img/cut-ds8.webp" width="1868" height="839" alt="A Neway Works dual drawer system, both drawers shut behind keyed brass latches">
+    <img class="hero__shot hero__shot--open" src="assets/img/cut-ds1.webp" width="1897" height="878" alt="" aria-hidden="true">
+    <ul class="marks" aria-hidden="true">
+      <li class="mark mark--l" style="--x:33.5%;--y:84%"><span><b>01</b>Keyed slam latch</span></li>
+      <li class="mark mark--r" style="--x:82.4%;--y:56.5%"><span><b>02</b>1.5 mm steel frame</span></li>
+      <li class="mark mark--l" style="--x:42%;--y:22%"><span><b>03</b>8 mm marine carpet</span></li>
+    </ul>
+  </div></div>
+  <div class="hero__base">
+  <p class="hero__status" aria-hidden="true"><i></i><span id="hero-status">Locked</span></p>
+  <dl class="hero__stats">
+    <div><dt>Steel frame</dt><dd><b>1.5</b><span>mm</span></dd></div>
+    <div><dt>Each drawer holds</dt><dd><b>150</b><span>kg</span></dd></div>
+    <div><dt>On every drawer</dt><dd><b>Keyed</b><span>latch</span></dd></div>
+    <div><dt>Drawer systems from</dt><dd><b>$1,785</b></dd></div>
+  </dl>
+  </div>
+</section>
+
+<!-- THE BUILD: four numbers on one pinned screen -->
+<section class="specs" id="build" aria-labelledby="build-h">
+  <header class="sec-head wrap">
+    <p class="tag"><span>02</span>The build</p>
+    <h2 id="build-h" class="head">Built like a strongroom.</h2>
+    <p class="lead">Steel where it counts, a keyed lock on every drawer, and carpet that outlasts the tools you drag across it.</p>
+  </header>
+  <div class="specs__stage">
+    <ul class="specs__list">
+      <li class="spec-item">
+        <div class="spec-item__pic frame"><img src="assets/img/frame.webp" width="1800" height="1201" loading="lazy" alt="Powder-coated steel frame of a drawer, marked Neway Works"></div>
+        <div class="spec-item__txt">
+          <p class="tag"><span>Spec 01 / 04</span>Steel frame</p>
+          <p class="figure"><span data-count="1.5" data-decimals="1">1.5</span><span class="figure__unit">mm</span></p>
+          <p class="lead">Galvanised steel frame, fully powder-coated. The drawers are 1.2 mm.</p>
+        </div>
+      </li>
+      <li class="spec-item">
+        <div class="spec-item__pic spec-item__pic--cut frame"><img src="assets/img/cut-ds3.webp" width="1776" height="1335" loading="lazy" alt="Two open drawers showing their galvanised steel sides"></div>
+        <div class="spec-item__txt">
+          <p class="tag"><span>Spec 02 / 04</span>Drawer load</p>
+          <p class="figure"><span data-count="150" data-decimals="0">150</span><span class="figure__unit">kg</span></p>
+          <p class="lead">What each drawer holds, fully loaded and fully extended.</p>
+        </div>
+      </li>
+      <li class="spec-item">
+        <div class="spec-item__pic frame"><img src="assets/img/runner.webp" width="1800" height="1202" loading="lazy" alt="The bearing runner under a sliding top"></div>
+        <div class="spec-item__txt">
+          <p class="tag"><span>Spec 03 / 04</span>Sliding top</p>
+          <p class="figure"><span data-count="100" data-decimals="0">100</span><span class="figure__unit">kg</span></p>
+          <p class="lead">Dynamic load a sliding top carries while it moves.</p>
+        </div>
+      </li>
+      <li class="spec-item">
+        <div class="spec-item__pic frame"><img src="assets/img/wing.webp" width="1800" height="1202" loading="lazy" alt="A hand lifting a carpeted side wing panel"></div>
+        <div class="spec-item__txt">
+          <p class="tag"><span>Spec 04 / 04</span>Marine carpet</p>
+          <p class="figure"><span data-count="8" data-decimals="0">8</span><span class="figure__unit">mm</span></p>
+          <p class="lead">Commercial-grade marine carpet over every surface.</p>
+        </div>
+      </li>
+    </ul>
+    <div class="specs__meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="inside" aria-labelledby="inside-h">
+  <figure class="inside__bg"><img src="assets/img/beam.webp" width="2000" height="782" loading="lazy" alt="A dual drawer system with one drawer open, lit from inside"></figure>
+  <div class="inside__wrap">
+    <div class="inside__body">
+      <header class="sec-head sec-head--stack">
+        <p class="tag"><span>03</span>Standard equipment</p>
+        <h2 id="inside-h" class="head">Inside every system.</h2>
+      </header>
+      <ul class="points">
+      <li><span class="points__n">01</span><h3>Designed in Australia</h3><p>Engineered here to fit the dual-cab utes sold across the country.</p></li>
+      <li><span class="points__n">02</span><h3>Galvanised steel</h3><p>A 1.5 mm frame and 1.2 mm drawers, powder-coated against corrosion.</p></li>
+      <li><span class="points__n">03</span><h3>Fixed or sliding top</h3><p>Choose a fixed floor or a sliding top to match how you load.</p></li>
+      <li><span class="points__n">04</span><h3>Keyed slam latches</h3><p>Aluminium latches that lock. Push to shut, pull to open.</p></li>
+      <li><span class="points__n">05</span><h3>Stay-open stop</h3><p>The drawer holds at full extension until you give it a firm knock.</p></li>
+      <li><span class="points__n">06</span><h3>150 kg drawers</h3><p>Each drawer holds 150 kg. Sliding tops carry 100 kg on the move.</p></li>
+      <li><span class="points__n">07</span><h3>Side wings</h3><p>Lift-out panels reach the storage beside the wheel arches from above.</p></li>
+      <li><span class="points__n">08</span><h3>Marine carpet</h3><p>8 mm commercial-grade carpet, made for wear and a long life.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SYSTEMS -->
+<section class="systems" id="systems" aria-labelledby="systems-h">
+  <header class="sec-head wrap">
+    <p class="tag"><span>04</span>Systems</p>
+    <h2 id="systems-h" class="head">Five systems. One lock.</h2>
+    <p class="lead">One keyed latch on every drawer. Each system bolts into the tub with a floor kit made for your ute.</p>
+  </header>
+  <ul class="cards wrap" aria-label="Drawer systems and prices">
+    <li><a class="card" href="#enquire" data-system="Dual Sliding Drawer System">
+      <span class="card__top"><span class="card__id">S—01</span><span>2 drawers</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sys1.webp" width="301" height="252" loading="lazy" alt="Dual Sliding Drawer System"></span>
+      <h3>Dual Sliding</h3>
+      <span class="card__desc">Two drawers. Both tops slide out over the tailgate.</span>
+      <span class="card__foot"><span class="card__price">$2,175</span><span class="card__go">Enquire <i aria-hidden="true">→</i></span></span>
+    </a></li>
+    <li><a class="card" href="#enquire" data-system="Fixed and Sliding Drawer System">
+      <span class="card__top"><span class="card__id">S—02</span><span>2 drawers</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sys2.webp" width="315" height="227" loading="lazy" alt="Fixed and Sliding Drawer System"></span>
+      <h3>Fixed and Sliding</h3>
+      <span class="card__desc">Two drawers. One fixed top, one that slides.</span>
+      <span class="card__foot"><span class="card__price">$1,980</span><span class="card__go">Enquire <i aria-hidden="true">→</i></span></span>
+    </a></li>
+    <li><a class="card" href="#enquire" data-system="Dual Fix Floor Drawer System">
+      <span class="card__top"><span class="card__id">S—03</span><span>2 drawers</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sys3.webp" width="328" height="256" loading="lazy" alt="Dual Fix Floor Drawer System"></span>
+      <h3>Dual Fix Floor</h3>
+      <span class="card__desc">Two drawers under one fixed floor.</span>
+      <span class="card__foot"><span class="card__price">$1,785</span><span class="card__go">Enquire <i aria-hidden="true">→</i></span></span>
+    </a></li>
+    <li><a class="card" href="#enquire" data-system="Single Sliding Drawer System">
+      <span class="card__top"><span class="card__id">S—04</span><span>1 drawer</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sys4.webp" width="201" height="254" loading="lazy" alt="Single Sliding Drawer System"></span>
+      <h3>Single Sliding</h3>
+      <span class="card__desc">One drawer with a sliding top.</span>
+      <span class="card__foot"><span class="card__price">$1,285</span><span class="card__go">Enquire <i aria-hidden="true">→</i></span></span>
+    </a></li>
+    <li><a class="card" href="#enquire" data-system="Single Fixed Floor Drawer System">
+      <span class="card__top"><span class="card__id">S—05</span><span>1 drawer</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sys5.webp" width="183" height="274" loading="lazy" alt="Single Fixed Floor Drawer System"></span>
+      <h3>Single Fixed Floor</h3>
+      <span class="card__desc">One drawer under a fixed floor.</span>
+      <span class="card__foot"><span class="card__price">$1,090</span><span class="card__go">Enquire <i aria-hidden="true">→</i></span></span>
+    </a></li>
+    <li><a class="card" href="#modules">
+      <span class="card__top"><span class="card__id">M—01</span><span>Module</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sf1.webp" width="1276" height="866" loading="lazy" alt="A single drawer module"></span>
+      <h3>Drawer modules</h3>
+      <span class="card__desc">A single drawer on its own, 1360 mm long.</span>
+      <span class="card__foot"><span class="card__price"><small>from</small> $695</span><span class="card__go">See both <i aria-hidden="true">→</i></span></span>
+    </a></li>
+  </ul>
+</section>
+
+<!-- MODULES -->
+<section class="modules wrap" id="modules" aria-labelledby="modules-h">
+  <div class="modules__pics">
+    <img class="modules__pic modules__pic--a" src="assets/img/cut-ss2.webp" width="1510" height="988" loading="lazy" alt="Single sliding floor drawer with the drawer pulled out">
+    <img class="modules__pic modules__pic--b" src="assets/img/cut-sf1.webp" width="1276" height="866" loading="lazy" alt="Single fix floor drawer in black">
+  </div>
+  <div class="modules__body">
+    <header class="sec-head sec-head--stack">
+      <p class="tag"><span>05</span>Modules</p>
+      <h2 id="modules-h" class="head">Drawer modules.</h2>
+      <p class="lead">One drawer, sold on its own, 1360 mm long. Same steel, same latch.</p>
+    </header>
+    <table class="spec">
+      <thead><tr><td></td><th scope="col">Fix floor</th><th scope="col">Sliding floor</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Price</th><td>$695</td><td>$890</td></tr>
+        <tr><th scope="row">Outside</th><td colspan="2">1360 × 525 × 340 mm</td></tr>
+        <tr><th scope="row">Inside</th><td colspan="2">1295 × 450 × 215 mm</td></tr>
+        <tr><th scope="row">Net weight</th><td>45 kg</td><td>54.3 kg</td></tr>
+        <tr><th scope="row">Packed</th><td colspan="2">1405 × 575 × 370 mm</td></tr>
+        <tr><th scope="row">Gross weight</th><td>48.5 kg</td><td>57.8 kg</td></tr>
+      </tbody>
+    </table>
+    <a class="btn btn--ghost" href="#enquire" data-system="Drawer module">Enquire about a module <i aria-hidden="true">→</i></a>
+  </div>
+</section>
+
+<!-- FIT YOUR UTE: the live thing -->
+<section class="fit wrap" id="fit" aria-labelledby="fit-h">
+  <header class="sec-head">
+    <p class="tag"><span>06</span>Fitment</p>
+    <h2 id="fit-h" class="head">Find your ute.</h2>
+    <p class="lead">Fourteen dual cabs. All five systems fit every one of them.</p>
+  </header>
+  <form class="fit__list" aria-label="Choose your ute">
+    <fieldset>
+      <legend class="vh">Choose your ute</legend>
+      <label><input type="radio" name="ute" value="ford-ranger-next-gen" data-name="Ford Ranger Next Gen" data-years="2022 to current" checked><span class="fit__n">01</span><span class="fit__name">Ford Ranger Next Gen</span><span class="fit__yrs">2022 to current</span></label>
+      <label><input type="radio" name="ute" value="ford-ranger-px" data-name="Ford Ranger PX" data-years="2012 to 2022"><span class="fit__n">02</span><span class="fit__name">Ford Ranger PX</span><span class="fit__yrs">2012 to 2022</span></label>
+      <label><input type="radio" name="ute" value="gwm-cannon" data-name="GWM Cannon" data-years="2022 to current"><span class="fit__n">03</span><span class="fit__name">GWM Cannon</span><span class="fit__yrs">2022 to current</span></label>
+      <label><input type="radio" name="ute" value="isuzu-d-max" data-name="Isuzu D-Max" data-years="2020 to current"><span class="fit__n">04</span><span class="fit__name">Isuzu D-Max</span><span class="fit__yrs">2020 to current</span></label>
+      <label><input type="radio" name="ute" value="ldv-t60" data-name="LDV T60" data-years="2017 to current"><span class="fit__n">05</span><span class="fit__name">LDV T60</span><span class="fit__yrs">2017 to current</span></label>
+      <label><input type="radio" name="ute" value="mazda-bt-50" data-name="Mazda BT-50" data-years="2020 to current"><span class="fit__n">06</span><span class="fit__name">Mazda BT-50</span><span class="fit__yrs">2020 to current</span></label>
+      <label><input type="radio" name="ute" value="mitsubishi-triton-mq" data-name="Mitsubishi Triton MQ" data-years="2015 to 2024"><span class="fit__n">07</span><span class="fit__name">Mitsubishi Triton MQ</span><span class="fit__yrs">2015 to 2024</span></label>
+      <label><input type="radio" name="ute" value="mitsubishi-triton-mv" data-name="Mitsubishi Triton MV" data-years="2024 to current"><span class="fit__n">08</span><span class="fit__name">Mitsubishi Triton MV</span><span class="fit__yrs">2024 to current</span></label>
+      <label><input type="radio" name="ute" value="nissan-navara-np300" data-name="Nissan Navara NP300" data-years="2015 to current"><span class="fit__n">09</span><span class="fit__name">Nissan Navara NP300</span><span class="fit__yrs">2015 to current</span></label>
+      <label><input type="radio" name="ute" value="ssangyong-musso-xlv" data-name="SsangYong Musso XLV" data-years="2022 to current"><span class="fit__n">10</span><span class="fit__name">SsangYong Musso XLV</span><span class="fit__yrs">2022 to current</span></label>
+      <label><input type="radio" name="ute" value="toyota-hilux-a-deck" data-name="Toyota Hilux A-Deck" data-years="2015 to current"><span class="fit__n">11</span><span class="fit__name">Toyota Hilux A-Deck</span><span class="fit__yrs">2015 to current</span></label>
+      <label><input type="radio" name="ute" value="toyota-hilux-j-deck" data-name="Toyota Hilux J-Deck" data-years="2015 to current"><span class="fit__n">12</span><span class="fit__name">Toyota Hilux J-Deck</span><span class="fit__yrs">2015 to current</span></label>
+      <label><input type="radio" name="ute" value="vw-amarok-2011" data-name="Volkswagen Amarok" data-years="2011 to 2023"><span class="fit__n">13</span><span class="fit__name">Volkswagen Amarok</span><span class="fit__yrs">2011 to 2023</span></label>
+      <label><input type="radio" name="ute" value="vw-amarok-2023" data-name="Volkswagen Amarok" data-years="2023 to current"><span class="fit__n">14</span><span class="fit__name">Volkswagen Amarok</span><span class="fit__yrs">2023 to current</span></label>
+    </fieldset>
+  </form>
+  <div class="fit__result">
+    <div class="bay">
+      <img id="fit-img" src="assets/img/ute-ford-ranger-next-gen.webp" width="900" height="675" loading="lazy" alt="Ford Ranger Next Gen, 2022 to current">
+      <span class="bay__scan" aria-hidden="true"></span>
+      <span class="bay__chip bay__chip--l" aria-hidden="true">Fitment check</span>
+      <span class="bay__chip bay__chip--r" aria-hidden="true"><span id="fit-n">01</span> / 14</span>
+    </div>
+    <div class="fit__out" aria-live="polite">
+      <div class="fit__id">
+        <h3 id="fit-name">Ford Ranger Next Gen</h3>
+        <p id="fit-years">Dual cab, 2022 to current</p>
+      </div>
+      <p class="fit__ok"><i aria-hidden="true"></i>All five systems fit</p>
+      <ul class="fit__prices">
+        <li><span>Single Fixed Floor</span><span>$1,090</span></li>
+        <li><span>Single Sliding</span><span>$1,285</span></li>
+        <li><span>Dual Fix Floor</span><span>$1,785</span></li>
+        <li><span>Fixed and Sliding</span><span>$1,980</span></li>
+        <li><span>Dual Sliding</span><span>$2,175</span></li>
+      </ul>
+      <a class="btn btn--solid" id="fit-go" href="#enquire">Enquire for this ute <i aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- INSTALLS -->
+<section class="installs" id="installs" aria-labelledby="installs-h">
+  <header class="sec-head wrap">
+    <p class="tag"><span>07</span>Installed</p>
+    <h2 id="installs-h" class="head">In the tub.</h2>
+    <div class="installs__side">
+      <p class="lead">Twenty-one installs, photographed in driveways and workshops.</p>
+      <button class="btn btn--ghost installs__all" type="button" data-i="0">See all 21 <i aria-hidden="true">→</i></button>
+    </div>
+  </header>
+  <div class="reel">
+    <div class="reel__track"><div class="reel__row reel__row--a">
+        <button class="shot" type="button" data-i="6"><img src="assets/img/install-113.webp" width="1200" height="900" loading="lazy" alt="Both sliding tops pulled out over a tailgate"></button>
+        <button class="shot" type="button" data-i="12"><img src="assets/img/install-119.webp" width="1200" height="900" loading="lazy" alt="Dual drawers seen from the tailgate"></button>
+        <button class="shot" type="button" data-i="1"><img src="assets/img/install-107.webp" width="1200" height="1600" loading="lazy" alt="Drawer with a sliding top pulled out of a van"></button>
+        <button class="shot" type="button" data-i="13"><img src="assets/img/install-120.webp" width="1200" height="900" loading="lazy" alt="Dual drawers filling the tub of a white ute"></button>
+        <button class="shot" type="button" data-i="19"><img src="assets/img/install-126.webp" width="1200" height="900" loading="lazy" alt="Dual drawers in a red ute"></button>
+        <button class="shot" type="button" data-i="5"><img src="assets/img/install-112.webp" width="1200" height="900" loading="lazy" alt="Dual drawers under a canopy in a workshop"></button>
+    </div></div>
+    <div class="reel__track"><div class="reel__row reel__row--b">
+        <button class="shot" type="button" data-i="9"><img src="assets/img/install-116.webp" width="1200" height="900" loading="lazy" alt="Dual drawers in a cream ute under a canopy"></button>
+        <button class="shot" type="button" data-i="15"><img src="assets/img/install-122.webp" width="1200" height="900" loading="lazy" alt="Dual drawers behind the tailgate of a white ute"></button>
+        <button class="shot" type="button" data-i="20"><img src="assets/img/install-127.webp" width="1200" height="1600" loading="lazy" alt="Single drawer behind a lowered tailgate"></button>
+        <button class="shot" type="button" data-i="8"><img src="assets/img/install-115.webp" width="1200" height="900" loading="lazy" alt="Dual drawers in a white ute with the tailgate down"></button>
+        <button class="shot" type="button" data-i="16"><img src="assets/img/install-123.webp" width="1200" height="900" loading="lazy" alt="Dual drawers seen from the side of a white ute"></button>
+        <button class="shot" type="button" data-i="4"><img src="assets/img/install-110.webp" width="1200" height="900" loading="lazy" alt="A drawer pulled open under a canopy"></button>
+    </div></div>
+  </div>
+</section>
+
+<!-- DEALERS -->
+<section class="dealers wrap" id="dealers" aria-labelledby="dealers-h">
+  <header class="sec-head">
+    <p class="tag"><span>08</span>Dealers</p>
+    <h2 id="dealers-h" class="head">Twenty-four dealers.</h2>
+    <p class="lead">Retail enquiries go through your local distributor. They fit what they sell.</p>
+  </header>
+  <div class="chips" role="group" aria-label="Show dealers by state"><button type="button" data-state="all" aria-pressed="true">All<span>24</span></button><button type="button" data-state="VIC" aria-pressed="false">VIC<span>08</span></button><button type="button" data-state="NSW" aria-pressed="false">NSW<span>08</span></button><button type="button" data-state="QLD" aria-pressed="false">QLD<span>03</span></button><button type="button" data-state="WA" aria-pressed="false">WA<span>02</span></button><button type="button" data-state="SA" aria-pressed="false">SA<span>02</span></button><button type="button" data-state="ACT" aria-pressed="false">ACT<span>01</span></button></div>
+  <table class="lineup">
+    <colgroup><col class="c-name"><col class="c-addr"><col class="c-tel"></colgroup>
+    <tbody data-state="VIC">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">Victoria<span>08</span></th></tr>
+      <tr><td>Bodyline Ute Accessories</td><td>3 Mallett Rd, Tullamarine 3043</td><td><a href="tel:+61393386455">(03) 9338 6455</a></td></tr>
+      <tr><td>Everything 4WD Cranbourne</td><td>3/280 S Gippsland Hwy, Cranbourne 3977</td><td><a href="tel:+61359955055">(03) 5995 5055</a></td></tr>
+      <tr><td>Everything 4WD Mitcham</td><td>474 Whitehorse Rd, Mitcham 3132</td><td><a href="tel:+61398745678">(03) 9874 5678</a></td></tr>
+      <tr><td>Extreme 4x4 Automotive</td><td>5 Dunlop Rd, Hoppers Crossing 3029</td><td><a href="tel:+61393690045">(03) 9369 0045</a></td></tr>
+      <tr><td>Mates 4x4 Pakenham</td><td>39 Commercial Dr, Pakenham 3810</td><td><a href="tel:+61359257799">(03) 5925 7799</a></td></tr>
+      <tr><td>Monster 4x4 Accessories</td><td>3/16 Melverton Dr, Hallam 3803</td><td><a href="tel:+61397937793">(03) 9793 7793</a></td></tr>
+      <tr><td>Mornington 4x4 &amp; Outdoor</td><td>199 Mornington Tyabb Rd, Mornington 3931</td><td><a href="tel:+61359297999">(03) 5929 7999</a></td></tr>
+      <tr><td>Statewide 4x4</td><td>11 Slater Parade, Keilor East 3033</td><td><a href="tel:+61394847838">(03) 9484 7838</a></td></tr>
+    </tbody>
+    <tbody data-state="NSW">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">New South Wales<span>08</span></th></tr>
+      <tr><td>Ballina Automotive and 4x4</td><td>24 Barlows Rd, Ballina 2478</td><td><a href="tel:+61266866062">(02) 6686 6062</a></td></tr>
+      <tr><td>Border Offroad 4x4 Accessories</td><td>3A Bennu Cct, Thurgoona 2640</td><td><a href="tel:+61260493050">(02) 6049 3050</a></td></tr>
+      <tr><td>Bossco Auto 4x4 Megastore</td><td>1/12 Bernera Rd, Prestons 2170</td><td><a href="tel:+61287296777">(02) 8729 6777</a></td></tr>
+      <tr><td>DC 4x4</td><td>24-26 Hollywood Dr, Lansvale 2166</td><td><a href="tel:+61297541795">(02) 9754 1795</a></td></tr>
+      <tr><td>Peter Warren Automotive</td><td>13 Hume Highway, Warwick Farm 2170</td><td><a href="tel:+61287775800">(02) 8777 5800</a></td></tr>
+      <tr><td>Ramped Up 4x4</td><td>2 Abel St, Jamisontown 2750</td><td><a href="tel:+61424446644">0424 446 644</a></td></tr>
+      <tr><td>Razorback Canopies</td><td>81 Riverstone Parade, Riverstone 2765</td><td><a href="tel:+61296277000">(02) 9627 7000</a></td></tr>
+      <tr><td>Tiger X All Auto Accessories</td><td>50/85-115 Alfred Rd, Chipping Norton 2170</td><td><a href="tel:+61426833998">0426 833 998</a></td></tr>
+    </tbody>
+    <tbody data-state="QLD">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">Queensland<span>03</span></th></tr>
+      <tr><td>Fourby’s 4WD Specialist</td><td>975 Ipswich Rd, Moorooka 4105</td><td><a href="tel:+61738922766">(07) 3892 2766</a></td></tr>
+      <tr><td>Peninsula 4x4 and Outdoor</td><td>222 Bruce Hwy Eastern Service Rd, Burpengary East 4505</td><td><a href="tel:+61738830972">(07) 3883 0972</a></td></tr>
+      <tr><td>Ute Mart</td><td>2/73 Lower West Burleigh Rd, Burleigh Waters 4220</td><td><a href="tel:+61755203804">(07) 5520 3804</a></td></tr>
+    </tbody>
+    <tbody data-state="WA">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">Western Australia<span>02</span></th></tr>
+      <tr><td>Canopies WA</td><td>2/1956 Beach Rd, Malaga 6090</td><td><a href="tel:+61892482685">(08) 9248 2685</a></td></tr>
+      <tr><td>Delux 4x4 Accessories</td><td>9/16 Remisko Dr, Forrestdale 6112</td><td><a href="tel:+61456820368">0456 820 368</a></td></tr>
+    </tbody>
+    <tbody data-state="SA">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">South Australia<span>02</span></th></tr>
+      <tr><td>Base Automotive</td><td>498 North East Rd, Windsor Gardens 5087</td><td><a href="tel:+61882614004">(08) 8261 4004</a></td></tr>
+      <tr><td>Fourplay 4x4</td><td>314 Main North Rd, Prospect 5082</td><td><a href="tel:+61883441614">(08) 8344 1614</a></td></tr>
+    </tbody>
+    <tbody data-state="ACT">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">Australian Capital Territory<span>01</span></th></tr>
+      <tr><td>Action 4x4</td><td>64 Kembla St, Fyshwick 2609</td><td><a href="tel:+61261030500">(02) 6103 0500</a></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ENQUIRE -->
+<section class="enquire wrap" id="enquire" aria-labelledby="enquire-h">
+  <div class="enquire__intro">
+    <header class="sec-head sec-head--stack">
+      <p class="tag"><span>09</span>Enquire</p>
+      <h2 id="enquire-h" class="head">Ask for the keys.</h2>
+      <p class="lead">Tell us your ute and the system you want. For dealer applications, say where you trade. We answer from Hallam, Victoria.</p>
+    </header>
+    <dl class="enquire__direct">
+      <div><dt>Email</dt><dd><a href="mailto:admin@newayworks.com.au">admin@newayworks.com.au</a></dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+61484600881">0484 600 881</a></dd></div>
+      <div><dt>Workshop</dt><dd><a href="https://maps.app.goo.gl/nM9JZGHqPaPyjQ2j8" rel="noopener">Unit 22, 21-22 National Drive, Hallam VIC 3803</a></dd></div>
+    </dl>
+  </div>
+  <form class="form" id="enquiry" action="mailto:admin@newayworks.com.au" method="post" enctype="text/plain">
+    <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+    <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+    <div class="field field--wide"><label for="f-ute">Your ute</label>
+      <select id="f-ute" name="ute">
+        <option value="">Choose a model</option>
+        <option>Ford Ranger Next Gen, 2022 to current</option>
+        <option>Ford Ranger PX, 2012 to 2022</option>
+        <option>GWM Cannon, 2022 to current</option>
+        <option>Isuzu D-Max, 2020 to current</option>
+        <option>LDV T60, 2017 to current</option>
+        <option>Mazda BT-50, 2020 to current</option>
+        <option>Mitsubishi Triton MQ, 2015 to 2024</option>
+        <option>Mitsubishi Triton MV, 2024 to current</option>
+        <option>Nissan Navara NP300, 2015 to current</option>
+        <option>SsangYong Musso XLV, 2022 to current</option>
+        <option>Toyota Hilux A-Deck, 2015 to current</option>
+        <option>Toyota Hilux J-Deck, 2015 to current</option>
+        <option>Volkswagen Amarok, 2011 to 2023</option>
+        <option>Volkswagen Amarok, 2023 to current</option>
+        <option>Something else</option>
+      </select>
+    </div>
+    <div class="field field--wide"><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="4" placeholder="Which system, and anything we should know"></textarea></div>
+    <div class="form__end">
+      <button class="btn btn--solid" type="submit">Send enquiry <i aria-hidden="true">→</i></button>
+      <p>Opens your mail app with the enquiry filled in.</p>
+    </div>
+  </form>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__cols wrap">
+    <div>
+      <p>Neway Works</p>
+      <p><a href="https://maps.app.goo.gl/nM9JZGHqPaPyjQ2j8" rel="noopener">Unit 22, 21-22 National Drive<br>Hallam VIC 3803</a></p>
+    </div>
+    <div>
+      <p>Contact</p>
+      <p><a href="mailto:admin@newayworks.com.au">admin@newayworks.com.au</a><br><a href="tel:+61484600881">0484 600 881</a></p>
+    </div>
+    <div>
+      <p>Follow</p>
+      <p><a href="https://www.facebook.com/profile.php?id=61562687346072" rel="noopener">Facebook</a><br><a href="https://www.instagram.com/newayworks_australia" rel="noopener">Instagram</a></p>
+    </div>
+    <div>
+      <p>Site</p>
+      <p><a href="#systems">Systems</a><br><a href="#fit">Fit your ute</a><br><a href="#dealers">Dealers</a></p>
+    </div>
+  </div>
+  <div class="foot__mark" aria-hidden="true">
+    <svg viewBox="0 0 1000 150" preserveAspectRatio="xMidYMid meet"><text x="500" y="122" text-anchor="middle" textLength="992" lengthAdjust="spacingAndGlyphs">Neway Works</text></svg>
+  </div>
+  <p class="foot__legal wrap"><span>© 2026 Newayworks. All rights reserved.</span><span><a href="https://cdn.shopify.com/s/files/1/0593/6588/4003/files/Terms_Conditions.pdf?v=1724289201" rel="noopener">Terms &amp; Conditions</a><a href="https://cdn.shopify.com/s/files/1/0593/6588/4003/files/NEWAY_WORKS_Website_Privacy_Policy.pdf?v=1724289201" rel="noopener">Privacy Policy</a></span></p>
+</footer>
+
+<!-- All installs -->
+<dialog class="box" id="box" aria-label="Install photographs">
+  <button class="box__close" type="button">Close</button>
+  <button class="box__nav box__nav--prev" type="button" aria-label="Previous photograph">←</button>
+  <img id="box-img" alt="">
+  <button class="box__nav box__nav--next" type="button" aria-label="Next photograph">→</button>
+  <p class="box__count" id="box-count"></p>
+</dialog>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/SplitText.min.js"></script>
+<script src="js/site.js?v=eeb64241"></script>
+<script src="js/switch.js?v=59c7c85c"></script><!-- preview only: palette switch -->
+</body>
+</html>
