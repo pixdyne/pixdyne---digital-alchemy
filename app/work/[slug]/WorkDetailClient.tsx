@@ -7,6 +7,7 @@ import gsap from 'gsap';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { CaseStudyItem } from '@/types';
 import { BeforeAfter } from '@/components/work/BeforeAfter';
+import { getServiceBySlug } from '@/lib/data/services';
 
 interface WorkDetailClientProps {
   work: CaseStudyItem;
@@ -32,6 +33,7 @@ const toServiceSlug = (svc: string): string =>
 
 export const WorkDetailClient: React.FC<WorkDetailClientProps> = ({ work }) => {
   const containerRef = useRef<HTMLDivElement>(null);
+  const followOn = work.followOnService ? getServiceBySlug(work.followOnService) : undefined;
   const hasHero = Boolean(work.img);
   const gallery = work.gallery ?? [];
 
@@ -211,6 +213,38 @@ export const WorkDetailClient: React.FC<WorkDetailClientProps> = ({ work }) => {
                   </figure>
                 ))}
               </div>
+            </section>
+          )}
+
+          {/* What carries on after the project. The service name, summary and
+              list come from lib/data/services.ts, so this never drifts from
+              the service page it links to. */}
+          {followOn && (
+            <section className="work-content rounded-xl border border-white/10 bg-brand-surface p-6 md:p-10">
+              <h2 className="text-3xl md:text-4xl font-serif italic mb-4">After launch: being found</h2>
+              <p className="text-lg md:text-xl text-brand-text/85 leading-relaxed">
+                A new design changes how a site looks. Whether people find it is separate, ongoing work, and it
+                now happens in two places: Google results, and the answers given by AI search such as ChatGPT,
+                Perplexity and Google&rsquo;s AI Overviews. Getting a business found, understood and cited
+                there is called generative engine optimisation, or GEO.
+              </p>
+              <p className="mt-4 text-lg md:text-xl text-brand-text/85 leading-relaxed">{followOn.description}</p>
+              <h3 className="mt-8 mb-4 text-xl font-serif italic">What {followOn.title} covers</h3>
+              <ul className="grid gap-x-10 gap-y-3 sm:grid-cols-2">
+                {followOn.features.map((feature) => (
+                  <li key={feature} className="flex gap-3 text-base text-brand-text/85">
+                    <span aria-hidden="true" className="mt-[0.6em] h-1.5 w-1.5 shrink-0 rounded-full bg-brand-yellow" />
+                    {feature}
+                  </li>
+                ))}
+              </ul>
+              <Link
+                href={`/services/${followOn.slug}`}
+                className="mt-8 inline-flex items-center gap-2 py-1 text-base text-brand-yellow hover:text-brand-yellow-hover transition-colors"
+              >
+                See {followOn.title}
+                <ArrowUpRight size={18} aria-hidden="true" />
+              </Link>
             </section>
           )}
 

@@ -119,6 +119,10 @@ export interface CaseStudyItem {
   // `unlistedCaseStudies`, so it never appears on /work, the homepage, the
   // services pages, the sitemap or llms.txt, and its page is noindex.
   unlisted?: boolean;
+  // Slug of the service that carries on after this project (lib/data/
+  // services.ts). When set, the detail page closes with a short introduction
+  // to that service, drawn from the service's own copy.
+  followOnService?: string;
 }
 
 export interface TeamMember {

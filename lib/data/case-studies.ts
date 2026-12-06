@@ -851,6 +851,7 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
     id: 'u01',
     slug: 'zhonghua-international-medicine',
     unlisted: true,
+    followOnService: 'seo-content',
     name: 'Zhonghua International Medicine',
     client: 'Zhonghua International Medicine',
     category: 'Website Visual Upgrade',
@@ -860,7 +861,7 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
     challenge:
       "Zhonghua International Medicine supplies Chinese medicine products to practitioners, clinics and herbal pharmacies from Oakleigh South, Melbourne. The existing home page sets a headline and a paragraph of company text beside a single photograph.",
     solution:
-      "We redesigned the home page in English and Chinese. It opens on the herbs themselves, full screen, with a line drawing of the plant laid over the photograph and one line saying who the business supplies. Below that, the page walks through the products on offer, the kinds of clients the business serves and how to get in touch. What is shown here is the design preview; it has not replaced the live site.",
+      "We redesigned the home page in English and Chinese. It opens on the herbs themselves, full screen, with a line drawing of the plant laid over the photograph and one line saying who the business supplies. Below that, the products are shown as photographs with the size of each range on them — 173 raw herbs, 154 granules; the six kinds of clients the business serves become a numbered list; the closing statement sits over a photograph; and contact gets a section of its own in place of a footer line. What is shown here is the design preview; it has not replaced the live site.",
     shortDescription:
       'Bilingual home page redesign for a Melbourne Chinese medicine supplier, led by the herbs themselves.',
     seoTitle: 'Zhonghua International Medicine — Website Redesign',
@@ -875,6 +876,34 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
         after: '/projects/ZHMedicine_After_Home.webp',
         beforeAlt: 'Zhonghua International Medicine home page before the redesign: a headline and paragraph beside a photograph of dried herbs',
         afterAlt: 'Zhonghua International Medicine home page after the redesign: a full-screen photograph of dried herbs with a line drawing of the plant over it'
+      },
+      {
+        label: 'Products',
+        before: '/projects/ZHMedicine_Before_Offer.webp',
+        after: '/projects/ZHMedicine_After_Offer.webp',
+        beforeAlt: 'Products section before the redesign: three text cards for raw herbs, granules and wellness products',
+        afterAlt: 'Products section after the redesign: three photographs for raw herbs, granules and Herb Sense, with the number of products on each'
+      },
+      {
+        label: 'Who we serve',
+        before: '/projects/ZHMedicine_Before_Clients.webp',
+        after: '/projects/ZHMedicine_After_Clients.webp',
+        beforeAlt: 'Who we serve section before the redesign: six small cards in two rows',
+        afterAlt: 'Who we serve section after the redesign: six client types as a numbered list with a line to apply as a partner'
+      },
+      {
+        label: 'Closing statement',
+        before: '/projects/ZHMedicine_Before_Closing.webp',
+        after: '/projects/ZHMedicine_After_Closing.webp',
+        beforeAlt: 'Closing statement before the redesign: a centred heading and paragraph on a plain ground',
+        afterAlt: 'Closing statement after the redesign: the same words set over a photograph of herbs, with a button to apply as a partner'
+      },
+      {
+        label: 'Contact',
+        before: '/projects/ZHMedicine_Before_Contact.webp',
+        after: '/projects/ZHMedicine_After_Contact.webp',
+        beforeAlt: 'Contact details before the redesign: address, email, phone and hours in the page footer',
+        afterAlt: 'Contact section after the redesign: the email address with buttons to email, call or apply, beside a card with address, phone and hours'
       }
     ],
     cardSize: 'small'
@@ -883,6 +912,7 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
     id: 'u02',
     slug: 'neway-works',
     unlisted: true,
+    followOnService: 'seo-content',
     name: 'Neway Works',
     client: 'Neway Works',
     category: 'Website Visual Upgrade',
@@ -898,13 +928,13 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
     seoTitle: 'Neway Works — Website Redesign',
     seoDescription:
       'A one-page website redesign for Neway Works, maker of lockable drawer systems for dual-cab utes: range, vehicle fit and dealers. Design preview by Pixdyne.',
-    img: '/projects/NewayWorks_After_Home.webp',
+    img: '/projects/NewayWorks_After_Cover.webp',
     // "Before" = the live site as captured 2026-12-06.
     beforeAfter: [
       {
         label: 'Home page',
         before: '/projects/NewayWorks_Before_Home.webp',
-        after: '/projects/NewayWorks_After_Home.webp',
+        after: '/projects/NewayWorks_After_Cover.webp',
         beforeAlt: 'Neway Works home page before the redesign: a banner with a drawer system on the left and a headline on the right',
         afterAlt: 'Neway Works home page after the redesign: the headline The vault for your ute above the drawer system with its parts labelled'
       },
@@ -918,7 +948,7 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
       {
         label: 'Vehicle fit',
         before: '/projects/NewayWorks_Before_Vehicle.webp',
-        after: '/projects/NewayWorks_After_Vehicle.webp',
+        after: '/projects/NewayWorks_After_Fit.webp',
         beforeAlt: 'Vehicle check before the redesign: four dropdown menus for make, model, body type and year',
         afterAlt: 'Vehicle check after the redesign: a list of dual-cab utes with the selected ute pictured beside it'
       },
