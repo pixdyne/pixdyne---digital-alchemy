@@ -54,10 +54,18 @@
   "/projects/Mustbuy_Category.png": {"w":2669,"h":1979,"kind":"device","box":[0,0,2662,1978]},
   "/projects/Mustbuy_Home.png": {"w":3300,"h":1869,"kind":"device","box":[47,0,3253,1867]},
   "/projects/Mustbuy_Payment.png": {"w":2946,"h":1723,"kind":"device","box":[0,0,2931,1720]},
+  "/projects/NewayWorks_After_Dealers.webp": {"w":1440,"h":900,"kind":"screen"},
+  "/projects/NewayWorks_After_Drawer.webp": {"w":1440,"h":900,"kind":"screen"},
+  "/projects/NewayWorks_After_Enquiry.webp": {"w":1440,"h":900,"kind":"screen"},
   "/projects/NewayWorks_After_Home.webp": {"w":1440,"h":900,"kind":"screen"},
+  "/projects/NewayWorks_After_Installs.webp": {"w":1440,"h":900,"kind":"screen"},
   "/projects/NewayWorks_After_Range.webp": {"w":1440,"h":900,"kind":"screen"},
   "/projects/NewayWorks_After_Vehicle.webp": {"w":1440,"h":900,"kind":"screen"},
+  "/projects/NewayWorks_Before_Dealers.webp": {"w":1440,"h":900,"kind":"screen"},
+  "/projects/NewayWorks_Before_Drawer.webp": {"w":1440,"h":900,"kind":"screen"},
+  "/projects/NewayWorks_Before_Enquiry.webp": {"w":1440,"h":900,"kind":"screen"},
   "/projects/NewayWorks_Before_Home.webp": {"w":1440,"h":900,"kind":"screen"},
+  "/projects/NewayWorks_Before_Installs.webp": {"w":1440,"h":900,"kind":"screen"},
   "/projects/NewayWorks_Before_Range.webp": {"w":1440,"h":900,"kind":"screen"},
   "/projects/NewayWorks_Before_Vehicle.webp": {"w":1440,"h":900,"kind":"screen"},
   "/projects/Nutsmart_About.png": {"w":3008,"h":2443,"kind":"device","box":[28,0,2970,2443]},
@@ -96,7 +104,5 @@
   "/projects/Youth_Leadership_Program_Apply.png": {"w":938,"h":534,"kind":"device","box":[13,0,925,534]},
   "/projects/Youth_Leadership_Program_Home.png": {"w":1012,"h":534,"kind":"device","box":[14,0,992,534]},
   "/projects/ZHMedicine_After_Home.webp": {"w":1440,"h":900,"kind":"screen"},
-  "/projects/ZHMedicine_After_Products.webp": {"w":1440,"h":900,"kind":"screen"},
-  "/projects/ZHMedicine_Before_Home.webp": {"w":1440,"h":900,"kind":"screen"},
-  "/projects/ZHMedicine_Before_Products.webp": {"w":1440,"h":900,"kind":"screen"}
+  "/projects/ZHMedicine_Before_Home.webp": {"w":1440,"h":900,"kind":"screen"}
 }

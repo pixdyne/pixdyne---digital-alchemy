@@ -856,16 +856,16 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
     category: 'Website Visual Upgrade',
     year: '2026',
     services: ['Web Development'],
-    stack: ['English and Chinese', 'Product catalogue', 'Visual redesign'],
+    stack: ['English and Chinese', 'Visual redesign'],
     challenge:
-      "Zhonghua International Medicine supplies Chinese medicine products to practitioners, clinics and herbal pharmacies from Oakleigh South, Melbourne. The range is large — 173 raw herbs and 154 concentrated granules — and the people who buy it know each herb by its Chinese name, its pinyin or its Latin name. The existing site shows the range as a grid of product cards under a short category list.",
+      "Zhonghua International Medicine supplies Chinese medicine products to practitioners, clinics and herbal pharmacies from Oakleigh South, Melbourne. The existing home page sets a headline and a paragraph of company text beside a single photograph.",
     solution:
-      "We redesigned the site in English and Chinese. The home page opens on the herbs themselves, with a line drawing of the plant laid over the photograph. The catalogue became a single page, the herb cabinet: every raw herb and granule in one place, searchable in Chinese, pinyin or Latin, and filterable by how the herb is prepared. Trade prices are shown to approved partners only, so a practitioner adds what they need to an order slip and sends it to the sales team for a quote. What is shown here is the design preview; it has not replaced the live site.",
+      "We redesigned the home page in English and Chinese. It opens on the herbs themselves, full screen, with a line drawing of the plant laid over the photograph and one line saying who the business supplies. Below that, the page walks through the products on offer, the kinds of clients the business serves and how to get in touch. What is shown here is the design preview; it has not replaced the live site.",
     shortDescription:
-      'Bilingual redesign for a Melbourne Chinese medicine supplier — the whole herb catalogue on one searchable page.',
+      'Bilingual home page redesign for a Melbourne Chinese medicine supplier, led by the herbs themselves.',
     seoTitle: 'Zhonghua International Medicine — Website Redesign',
     seoDescription:
-      'A bilingual website redesign for a Melbourne Chinese medicine supplier: a searchable herb catalogue and an order slip for trade quotes. Design preview by Pixdyne.',
+      'A bilingual home page redesign for a Melbourne Chinese medicine supplier, opening on the herbs with products, clients and contact below. Design preview by Pixdyne.',
     img: '/projects/ZHMedicine_After_Home.webp',
     // "Before" = the live site as captured 2026-12-06.
     beforeAfter: [
@@ -875,13 +875,6 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
         after: '/projects/ZHMedicine_After_Home.webp',
         beforeAlt: 'Zhonghua International Medicine home page before the redesign: a headline and paragraph beside a photograph of dried herbs',
         afterAlt: 'Zhonghua International Medicine home page after the redesign: a full-screen photograph of dried herbs with a line drawing of the plant over it'
-      },
-      {
-        label: 'Product catalogue',
-        before: '/projects/ZHMedicine_Before_Products.webp',
-        after: '/projects/ZHMedicine_After_Products.webp',
-        beforeAlt: 'Product catalogue before the redesign: a grid of product cards with a category list on the left',
-        afterAlt: 'Product catalogue after the redesign: counts of raw herbs and granules above a search field and preparation filters'
       }
     ],
     cardSize: 'small'
@@ -897,14 +890,14 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
     services: ['Web Development'],
     stack: ['English and Chinese', 'Product range', 'Visual redesign'],
     challenge:
-      "Neway Works designs and engineers lockable drawer systems for dual-cab utes in Australia. The existing site opens on a banner, lists the range as product thumbnails, and keeps the vehicle check on a separate page behind four dropdown menus.",
+      "Neway Works designs and engineers lockable drawer systems for dual-cab utes in Australia. The existing site spreads the story over separate pages: a banner and product thumbnails on the home page, a vehicle check behind four dropdown menus, a photo gallery, a distributor locator and a contact form.",
     solution:
-      "We redesigned the site around the product. The home page opens on the drawer system itself with its parts called out — the 1.5 mm steel frame, the keyed slam latch, the 8 mm marine carpet — and the key figures in a row underneath. The five systems sit side by side so they can be compared, and a section called Find your ute lists the fourteen dual cabs they fit in place of the dropdown menus. The page is in English and Chinese and ends in an enquiry form. What is shown here is the design preview; it has not replaced the live site.",
+      "We redesigned the site around the product and brought it onto one page. It opens on the drawer system itself with its parts called out — the 1.5 mm steel frame, the keyed slam latch, the 8 mm marine carpet — and the key figures in a row underneath. Further down, the five systems sit side by side so they can be compared; the single drawer modules are set out as a table of prices, sizes and weights; a section called Find your ute lists the fourteen dual cabs the systems fit in place of the dropdown menus; twenty-one installs are shown as photographs; the twenty-four dealers are listed by state; and the page ends in an enquiry form. It is in English and Chinese. What is shown here is the design preview; it has not replaced the live site.",
     shortDescription:
       'Redesign for an Australian ute drawer-system maker — the product, its parts and the utes it fits on one page.',
     seoTitle: 'Neway Works — Website Redesign',
     seoDescription:
-      'A website redesign for Neway Works, maker of lockable drawer systems for dual-cab utes: product-led home page and a vehicle fit list. Design preview by Pixdyne.',
+      'A one-page website redesign for Neway Works, maker of lockable drawer systems for dual-cab utes: range, vehicle fit and dealers. Design preview by Pixdyne.',
     img: '/projects/NewayWorks_After_Home.webp',
     // "Before" = the live site as captured 2026-12-06.
     beforeAfter: [
@@ -913,7 +906,7 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
         before: '/projects/NewayWorks_Before_Home.webp',
         after: '/projects/NewayWorks_After_Home.webp',
         beforeAlt: 'Neway Works home page before the redesign: a banner with a drawer system on the left and a headline on the right',
-        afterAlt: 'Neway Works home page after the redesign: the drawer system centred on a dark ground with its parts labelled'
+        afterAlt: 'Neway Works home page after the redesign: the headline The vault for your ute above the drawer system with its parts labelled'
       },
       {
         label: 'Product range',
@@ -928,6 +921,34 @@ export const unlistedCaseStudies: CaseStudyItem[] = [
         after: '/projects/NewayWorks_After_Vehicle.webp',
         beforeAlt: 'Vehicle check before the redesign: four dropdown menus for make, model, body type and year',
         afterAlt: 'Vehicle check after the redesign: a list of dual-cab utes with the selected ute pictured beside it'
+      },
+      {
+        label: 'Single drawers',
+        before: '/projects/NewayWorks_Before_Drawer.webp',
+        after: '/projects/NewayWorks_After_Drawer.webp',
+        beforeAlt: 'Single drawer before the redesign: a product page with one photograph, a price and an enquiry button',
+        afterAlt: 'Single drawers after the redesign: two drawer modules beside a table of prices, sizes and weights'
+      },
+      {
+        label: 'Installs',
+        before: '/projects/NewayWorks_Before_Installs.webp',
+        after: '/projects/NewayWorks_After_Installs.webp',
+        beforeAlt: 'Install photographs before the redesign: a gallery page with a grid of six photographs',
+        afterAlt: 'Install photographs after the redesign: a section headed In the tub with a band of install photographs'
+      },
+      {
+        label: 'Dealers',
+        before: '/projects/NewayWorks_Before_Dealers.webp',
+        after: '/projects/NewayWorks_After_Dealers.webp',
+        beforeAlt: 'Dealers before the redesign: a distributor locator page with a search field and a map area',
+        afterAlt: 'Dealers after the redesign: twenty-four dealers listed by state with addresses and phone numbers'
+      },
+      {
+        label: 'Enquiry',
+        before: '/projects/NewayWorks_Before_Enquiry.webp',
+        after: '/projects/NewayWorks_After_Enquiry.webp',
+        beforeAlt: 'Enquiry before the redesign: a contact page with a long form',
+        afterAlt: 'Enquiry after the redesign: contact details beside a short enquiry form'
       }
     ],
     cardSize: 'small'
