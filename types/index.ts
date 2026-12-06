@@ -115,6 +115,10 @@ export interface CaseStudyItem {
   // projects — rendered as a drag-to-compare frame (components/work/
   // BeforeAfter.tsx). Each pair must be the same size (1440×900).
   beforeAfter?: { label: string; before: string; after: string; beforeAlt?: string; afterAlt?: string }[];
+  // Reachable by its URL only. An unlisted case study lives in
+  // `unlistedCaseStudies`, so it never appears on /work, the homepage, the
+  // services pages, the sitemap or llms.txt, and its page is noindex.
+  unlisted?: boolean;
 }
 
 export interface TeamMember {

@@ -54,7 +54,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     alternates: {
       canonical: `https://pixdyne.com/work/${slug}`
-    }
+    },
+    // Unlisted previews are for people who were sent the link, not for search.
+    ...(work.unlisted ? { robots: { index: false, follow: false } } : {})
   };
 }
 
