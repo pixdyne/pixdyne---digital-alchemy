@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neway Works｜双排皮卡带锁抽屉系统</title>
+<meta name="description" content="Neway Works 为双排皮卡打造带锁的镀锌钢抽屉系统，澳大利亚设计与工程开发。抽屉系统 $1,785 起，全澳 24 家经销商有售。">
+<meta name="theme-color" content="#171717">
+<meta property="og:title" content="Neway Works｜装进皮卡的金库">
+<meta property="og:description" content="为双排皮卡打造的带锁镀锌钢抽屉系统，澳大利亚设计与工程开发。">
+<meta property="og:image" content="assets/img/beam.webp">
+<link rel="icon" href="assets/img/favicon.png">
+<script>
+  document.documentElement.classList.add('js');
+  /* If the animation library never arrives, never leave the door shut. */
+  setTimeout(function () { if (!window.gsap) document.documentElement.classList.add('no-gsap'); }, 3500);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400..700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/cut-ds8.webp">
+<link rel="stylesheet" href="css/site.css?v=29bf6847">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<!-- The vault door: shown only while the page unlocks -->
+<div class="door" aria-hidden="true">
+  <div class="door__slab door__slab--l"></div>
+  <div class="door__slab door__slab--r"></div>
+  <div class="door__seam"></div>
+  <div class="door__core">
+    <svg class="dial" viewBox="0 0 240 240" width="240" height="240">
+      <g class="dial__spin">
+        <circle class="dial__ticks" cx="120" cy="120" r="112"/>
+        <circle class="dial__majors" cx="120" cy="120" r="109"/>
+      </g>
+      <circle class="dial__track" cx="120" cy="120" r="92"/>
+      <circle class="dial__arc" cx="120" cy="120" r="92" pathLength="100" transform="rotate(-90 120 120)"/>
+      <g class="dial__bolts">
+        <rect x="118.5" y="14" width="3" height="22"/><rect x="118.5" y="204" width="3" height="22"/>
+        <rect x="14" y="118.5" width="22" height="3"/><rect x="204" y="118.5" width="22" height="3"/>
+      </g>
+    </svg>
+    <p class="door__count"><span id="door-n">000</span></p>
+  </div>
+  <p class="door__meta door__meta--l">Neway Works</p>
+  <p class="door__meta door__meta--r" id="door-status">身份验证中</p>
+</div>
+
+<header class="bar">
+  <a class="bar__logo" href="#top" aria-label="Neway Works，回到顶部"><img src="assets/img/logo.png" width="162" height="68" alt="Neway Works"></a>
+  <nav class="bar__nav" id="nav" aria-label="主导航">
+    <a href="#build">做工</a>
+    <a href="#systems">系统</a>
+    <a href="#fit">适配车型</a>
+    <a href="#installs">安装实拍</a>
+    <a href="#dealers">经销商</a>
+  </nav>
+  <div class="bar__end">
+    <div class="lang" role="group" aria-label="语言"><a href="index.html" lang="en" hreflang="en">EN</a><i></i><a href="zh.html" lang="zh-CN" hreflang="zh-CN" aria-current="true">中文</a></div>
+    <a class="btn btn--solid btn--sm" href="#enquire">咨询</a>
+    <button class="bar__menu" type="button" aria-expanded="false" aria-controls="nav"><span class="vh">菜单</span><i></i><i></i></button>
+  </div>
+  <span class="bar__progress" aria-hidden="true"></span>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero__light" aria-hidden="true"></div>
+  <div class="hero__copy">
+    <div class="hero__main">
+      <p class="tag"><span>NW—01</span>带锁皮卡抽屉系统</p>
+      <h1 class="hero__title"><span class="line"><span class="line__in">装进皮卡的</span></span><span class="line"><span class="line__in">金库。</span></span></h1>
+    </div>
+    <div class="hero__side">
+      <p class="hero__lede">为双排皮卡打造的带锁镀锌钢抽屉系统。澳大利亚设计与工程开发。</p>
+      <div class="hero__cta">
+        <a class="btn btn--solid" href="#fit">查找你的车型 <i aria-hidden="true">→</i></a>
+        <a class="btn btn--ghost" href="#build">看做工</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero__stage"><div class="hero__rise">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <img class="hero__shot hero__shot--closed" src="assets/img/cut-ds8.webp" width="1868" height="839" alt="Neway Works 双抽屉系统，两个抽屉关闭，配带钥匙的黄铜色碰锁">
+    <img class="hero__shot hero__shot--open" src="assets/img/cut-ds1.webp" width="1897" height="878" alt="" aria-hidden="true">
+    <ul class="marks" aria-hidden="true">
+      <li class="mark mark--l" style="--x:33.5%;--y:84%"><span><b>01</b>带钥匙碰锁</span></li>
+      <li class="mark mark--r" style="--x:82.4%;--y:56.5%"><span><b>02</b>1.5 mm 钢制框架</span></li>
+      <li class="mark mark--l" style="--x:42%;--y:22%"><span><b>03</b>8 mm 船用级地毯</span></li>
+    </ul>
+  </div></div>
+  <div class="hero__base">
+  <p class="hero__status" aria-hidden="true"><i></i><span id="hero-status">已上锁</span></p>
+  <dl class="hero__stats">
+    <div><dt>钢制框架</dt><dd><b>1.5</b><span>mm</span></dd></div>
+    <div><dt>单个抽屉承重</dt><dd><b>150</b><span>kg</span></dd></div>
+    <div><dt>每个抽屉标配</dt><dd><b>钥匙</b><span>碰锁</span></dd></div>
+    <div><dt>抽屉系统起价</dt><dd><b>$1,785</b></dd></div>
+  </dl>
+  </div>
+</section>
+
+<!-- THE BUILD: four numbers on one pinned screen -->
+<section class="specs" id="build" aria-labelledby="build-h">
+  <header class="sec-head wrap">
+    <p class="tag"><span>02</span>做工</p>
+    <h2 id="build-h" class="head">按保险库的标准打造。</h2>
+    <p class="lead">该用钢的地方用钢，每个抽屉都配钥匙锁，地毯比你拖过它的工具更耐用。</p>
+  </header>
+  <div class="specs__stage">
+    <ul class="specs__list">
+      <li class="spec-item">
+        <div class="spec-item__pic frame"><img src="assets/img/frame.webp" width="1800" height="1201" loading="lazy" alt="抽屉的粉末喷涂钢制框架，带 Neway Works 标识"></div>
+        <div class="spec-item__txt">
+          <p class="tag"><span>规格 01 / 04</span>钢制框架</p>
+          <p class="figure"><span data-count="1.5" data-decimals="1">1.5</span><span class="figure__unit">mm</span></p>
+          <p class="lead">镀锌钢框架，整体粉末喷涂。抽屉板厚 1.2 mm。</p>
+        </div>
+      </li>
+      <li class="spec-item">
+        <div class="spec-item__pic spec-item__pic--cut frame"><img src="assets/img/cut-ds3.webp" width="1776" height="1335" loading="lazy" alt="两个拉开的抽屉，露出镀锌钢侧板"></div>
+        <div class="spec-item__txt">
+          <p class="tag"><span>规格 02 / 04</span>抽屉承重</p>
+          <p class="figure"><span data-count="150" data-decimals="0">150</span><span class="figure__unit">kg</span></p>
+          <p class="lead">每个抽屉在满载并完全拉出时的承重。</p>
+        </div>
+      </li>
+      <li class="spec-item">
+        <div class="spec-item__pic frame"><img src="assets/img/runner.webp" width="1800" height="1202" loading="lazy" alt="滑动台面下方的轴承滑轨"></div>
+        <div class="spec-item__txt">
+          <p class="tag"><span>规格 03 / 04</span>滑动台面</p>
+          <p class="figure"><span data-count="100" data-decimals="0">100</span><span class="figure__unit">kg</span></p>
+          <p class="lead">滑动台面在移动过程中可承载的动态载荷。</p>
+        </div>
+      </li>
+      <li class="spec-item">
+        <div class="spec-item__pic frame"><img src="assets/img/wing.webp" width="1800" height="1202" loading="lazy" alt="一只手掀起铺有地毯的侧翼盖板"></div>
+        <div class="spec-item__txt">
+          <p class="tag"><span>规格 04 / 04</span>船用级地毯</p>
+          <p class="figure"><span data-count="8" data-decimals="0">8</span><span class="figure__unit">mm</span></p>
+          <p class="lead">所有表面均覆盖商用级船用地毯。</p>
+        </div>
+      </li>
+    </ul>
+    <div class="specs__meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="inside" aria-labelledby="inside-h">
+  <figure class="inside__bg"><img src="assets/img/beam.webp" width="2000" height="782" loading="lazy" alt="一套双抽屉系统，其中一个抽屉拉开，内部透出灯光"></figure>
+  <div class="inside__wrap">
+    <div class="inside__body">
+      <header class="sec-head sec-head--stack">
+        <p class="tag"><span>03</span>标准配置</p>
+        <h2 id="inside-h" class="head">每套系统的标配。</h2>
+      </header>
+      <ul class="points">
+      <li><span class="points__n">01</span><h3>澳大利亚设计</h3><p>在本地完成工程开发，适配全澳在售的双排皮卡。</p></li>
+      <li><span class="points__n">02</span><h3>镀锌钢</h3><p>1.5 mm 框架、1.2 mm 抽屉，粉末喷涂防腐蚀。</p></li>
+      <li><span class="points__n">03</span><h3>固定或滑动台面</h3><p>按你的装载习惯，选固定台面或滑动台面。</p></li>
+      <li><span class="points__n">04</span><h3>带钥匙碰锁</h3><p>铝制碰锁，可上锁。一推即关，一拉即开。</p></li>
+      <li><span class="points__n">05</span><h3>全开限位</h3><p>抽屉完全拉出后保持不动，用力一推才会回位。</p></li>
+      <li><span class="points__n">06</span><h3>150 kg 抽屉</h3><p>每个抽屉承重 150 kg，滑动台面移动时可承载 100 kg。</p></li>
+      <li><span class="points__n">07</span><h3>侧翼盖板</h3><p>可取下的盖板，从上方取用轮拱两侧的储物空间。</p></li>
+      <li><span class="points__n">08</span><h3>船用级地毯</h3><p>8 mm 商用级地毯，耐磨，寿命长。</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SYSTEMS -->
+<section class="systems" id="systems" aria-labelledby="systems-h">
+  <header class="sec-head wrap">
+    <p class="tag"><span>04</span>系统</p>
+    <h2 id="systems-h" class="head">五套系统，一把锁。</h2>
+    <p class="lead">每个抽屉一把钥匙碰锁。每套系统都用对应车型的底板安装套件，以螺栓固定在货箱内。</p>
+  </header>
+  <ul class="cards wrap" aria-label="抽屉系统与价格">
+    <li><a class="card" href="#enquire" data-system="Dual Sliding Drawer System">
+      <span class="card__top"><span class="card__id">S—01</span><span>2 个抽屉</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sys1.webp" width="301" height="252" loading="lazy" alt="双滑动式"></span>
+      <h3>双滑动式</h3>
+      <span class="card__desc">两个抽屉，两块台面都能滑出到尾门上方。</span>
+      <span class="card__foot"><span class="card__price">$2,175</span><span class="card__go">咨询 <i aria-hidden="true">→</i></span></span>
+    </a></li>
+    <li><a class="card" href="#enquire" data-system="Fixed and Sliding Drawer System">
+      <span class="card__top"><span class="card__id">S—02</span><span>2 个抽屉</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sys2.webp" width="315" height="227" loading="lazy" alt="固定＋滑动式"></span>
+      <h3>固定＋滑动式</h3>
+      <span class="card__desc">两个抽屉，一块固定台面，一块滑动台面。</span>
+      <span class="card__foot"><span class="card__price">$1,980</span><span class="card__go">咨询 <i aria-hidden="true">→</i></span></span>
+    </a></li>
+    <li><a class="card" href="#enquire" data-system="Dual Fix Floor Drawer System">
+      <span class="card__top"><span class="card__id">S—03</span><span>2 个抽屉</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sys3.webp" width="328" height="256" loading="lazy" alt="双固定式"></span>
+      <h3>双固定式</h3>
+      <span class="card__desc">两个抽屉，共用一块固定台面。</span>
+      <span class="card__foot"><span class="card__price">$1,785</span><span class="card__go">咨询 <i aria-hidden="true">→</i></span></span>
+    </a></li>
+    <li><a class="card" href="#enquire" data-system="Single Sliding Drawer System">
+      <span class="card__top"><span class="card__id">S—04</span><span>1 个抽屉</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sys4.webp" width="201" height="254" loading="lazy" alt="单滑动式"></span>
+      <h3>单滑动式</h3>
+      <span class="card__desc">一个抽屉，配滑动台面。</span>
+      <span class="card__foot"><span class="card__price">$1,285</span><span class="card__go">咨询 <i aria-hidden="true">→</i></span></span>
+    </a></li>
+    <li><a class="card" href="#enquire" data-system="Single Fixed Floor Drawer System">
+      <span class="card__top"><span class="card__id">S—05</span><span>1 个抽屉</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sys5.webp" width="183" height="274" loading="lazy" alt="单固定式"></span>
+      <h3>单固定式</h3>
+      <span class="card__desc">一个抽屉，配固定台面。</span>
+      <span class="card__foot"><span class="card__price">$1,090</span><span class="card__go">咨询 <i aria-hidden="true">→</i></span></span>
+    </a></li>
+    <li><a class="card" href="#modules">
+      <span class="card__top"><span class="card__id">M—01</span><span>模块</span></span>
+      <span class="card__pic"><img src="assets/img/cut-sf1.webp" width="1276" height="866" loading="lazy" alt="单个抽屉模块"></span>
+      <h3>抽屉模块</h3>
+      <span class="card__desc">单独一个抽屉，长 1360 mm。</span>
+      <span class="card__foot"><span class="card__price">$695 <small>起</small></span><span class="card__go">查看两款 <i aria-hidden="true">→</i></span></span>
+    </a></li>
+  </ul>
+</section>
+
+<!-- MODULES -->
+<section class="modules wrap" id="modules" aria-labelledby="modules-h">
+  <div class="modules__pics">
+    <img class="modules__pic modules__pic--a" src="assets/img/cut-ss2.webp" width="1510" height="988" loading="lazy" alt="单滑动台面抽屉，抽屉已拉出">
+    <img class="modules__pic modules__pic--b" src="assets/img/cut-sf1.webp" width="1276" height="866" loading="lazy" alt="黑色单固定台面抽屉">
+  </div>
+  <div class="modules__body">
+    <header class="sec-head sec-head--stack">
+      <p class="tag"><span>05</span>模块</p>
+      <h2 id="modules-h" class="head">抽屉模块。</h2>
+      <p class="lead">单个抽屉，单独出售，长 1360 mm。同样的钢材，同样的锁。</p>
+    </header>
+    <table class="spec">
+      <thead><tr><td></td><th scope="col">固定台面</th><th scope="col">滑动台面</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">价格</th><td>$695</td><td>$890</td></tr>
+        <tr><th scope="row">外部尺寸</th><td colspan="2">1360 × 525 × 340 mm</td></tr>
+        <tr><th scope="row">内部尺寸</th><td colspan="2">1295 × 450 × 215 mm</td></tr>
+        <tr><th scope="row">净重</th><td>45 kg</td><td>54.3 kg</td></tr>
+        <tr><th scope="row">包装尺寸</th><td colspan="2">1405 × 575 × 370 mm</td></tr>
+        <tr><th scope="row">毛重</th><td>48.5 kg</td><td>57.8 kg</td></tr>
+      </tbody>
+    </table>
+    <a class="btn btn--ghost" href="#enquire" data-system="Drawer module">咨询抽屉模块 <i aria-hidden="true">→</i></a>
+  </div>
+</section>
+
+<!-- FIT YOUR UTE: the live thing -->
+<section class="fit wrap" id="fit" aria-labelledby="fit-h">
+  <header class="sec-head">
+    <p class="tag"><span>06</span>车型适配</p>
+    <h2 id="fit-h" class="head">找到你的车。</h2>
+    <p class="lead">十四款双排皮卡，五套系统全部适配。</p>
+  </header>
+  <form class="fit__list" aria-label="选择你的车型">
+    <fieldset>
+      <legend class="vh">选择你的车型</legend>
+      <label><input type="radio" name="ute" value="ford-ranger-next-gen" data-name="Ford Ranger Next Gen" data-years="2022 至今" checked><span class="fit__n">01</span><span class="fit__name">Ford Ranger Next Gen</span><span class="fit__yrs">2022 至今</span></label>
+      <label><input type="radio" name="ute" value="ford-ranger-px" data-name="Ford Ranger PX" data-years="2012–2022"><span class="fit__n">02</span><span class="fit__name">Ford Ranger PX</span><span class="fit__yrs">2012–2022</span></label>
+      <label><input type="radio" name="ute" value="gwm-cannon" data-name="GWM Cannon" data-years="2022 至今"><span class="fit__n">03</span><span class="fit__name">GWM Cannon</span><span class="fit__yrs">2022 至今</span></label>
+      <label><input type="radio" name="ute" value="isuzu-d-max" data-name="Isuzu D-Max" data-years="2020 至今"><span class="fit__n">04</span><span class="fit__name">Isuzu D-Max</span><span class="fit__yrs">2020 至今</span></label>
+      <label><input type="radio" name="ute" value="ldv-t60" data-name="LDV T60" data-years="2017 至今"><span class="fit__n">05</span><span class="fit__name">LDV T60</span><span class="fit__yrs">2017 至今</span></label>
+      <label><input type="radio" name="ute" value="mazda-bt-50" data-name="Mazda BT-50" data-years="2020 至今"><span class="fit__n">06</span><span class="fit__name">Mazda BT-50</span><span class="fit__yrs">2020 至今</span></label>
+      <label><input type="radio" name="ute" value="mitsubishi-triton-mq" data-name="Mitsubishi Triton MQ" data-years="2015–2024"><span class="fit__n">07</span><span class="fit__name">Mitsubishi Triton MQ</span><span class="fit__yrs">2015–2024</span></label>
+      <label><input type="radio" name="ute" value="mitsubishi-triton-mv" data-name="Mitsubishi Triton MV" data-years="2024 至今"><span class="fit__n">08</span><span class="fit__name">Mitsubishi Triton MV</span><span class="fit__yrs">2024 至今</span></label>
+      <label><input type="radio" name="ute" value="nissan-navara-np300" data-name="Nissan Navara NP300" data-years="2015 至今"><span class="fit__n">09</span><span class="fit__name">Nissan Navara NP300</span><span class="fit__yrs">2015 至今</span></label>
+      <label><input type="radio" name="ute" value="ssangyong-musso-xlv" data-name="SsangYong Musso XLV" data-years="2022 至今"><span class="fit__n">10</span><span class="fit__name">SsangYong Musso XLV</span><span class="fit__yrs">2022 至今</span></label>
+      <label><input type="radio" name="ute" value="toyota-hilux-a-deck" data-name="Toyota Hilux A-Deck" data-years="2015 至今"><span class="fit__n">11</span><span class="fit__name">Toyota Hilux A-Deck</span><span class="fit__yrs">2015 至今</span></label>
+      <label><input type="radio" name="ute" value="toyota-hilux-j-deck" data-name="Toyota Hilux J-Deck" data-years="2015 至今"><span class="fit__n">12</span><span class="fit__name">Toyota Hilux J-Deck</span><span class="fit__yrs">2015 至今</span></label>
+      <label><input type="radio" name="ute" value="vw-amarok-2011" data-name="Volkswagen Amarok" data-years="2011–2023"><span class="fit__n">13</span><span class="fit__name">Volkswagen Amarok</span><span class="fit__yrs">2011–2023</span></label>
+      <label><input type="radio" name="ute" value="vw-amarok-2023" data-name="Volkswagen Amarok" data-years="2023 至今"><span class="fit__n">14</span><span class="fit__name">Volkswagen Amarok</span><span class="fit__yrs">2023 至今</span></label>
+    </fieldset>
+  </form>
+  <div class="fit__result">
+    <div class="bay">
+      <img id="fit-img" src="assets/img/ute-ford-ranger-next-gen.webp" width="900" height="675" loading="lazy" alt="Ford Ranger Next Gen, 2022 至今">
+      <span class="bay__scan" aria-hidden="true"></span>
+      <span class="bay__chip bay__chip--l" aria-hidden="true">适配检测</span>
+      <span class="bay__chip bay__chip--r" aria-hidden="true"><span id="fit-n">01</span> / 14</span>
+    </div>
+    <div class="fit__out" aria-live="polite">
+      <div class="fit__id">
+        <h3 id="fit-name">Ford Ranger Next Gen</h3>
+        <p id="fit-years">双排，2022 至今</p>
+      </div>
+      <p class="fit__ok"><i aria-hidden="true"></i>五套系统全部适配</p>
+      <ul class="fit__prices">
+        <li><span>单固定式</span><span>$1,090</span></li>
+        <li><span>单滑动式</span><span>$1,285</span></li>
+        <li><span>双固定式</span><span>$1,785</span></li>
+        <li><span>固定＋滑动式</span><span>$1,980</span></li>
+        <li><span>双滑动式</span><span>$2,175</span></li>
+      </ul>
+      <a class="btn btn--solid" id="fit-go" href="#enquire">就这款车咨询 <i aria-hidden="true">→</i></a>
+    </div>
+  </div>
+</section>
+
+<!-- INSTALLS -->
+<section class="installs" id="installs" aria-labelledby="installs-h">
+  <header class="sec-head wrap">
+    <p class="tag"><span>07</span>安装实拍</p>
+    <h2 id="installs-h" class="head">装在货箱里。</h2>
+    <div class="installs__side">
+      <p class="lead">二十一组安装实拍，拍摄于车道和车间。</p>
+      <button class="btn btn--ghost installs__all" type="button" data-i="0">查看全部 21 张 <i aria-hidden="true">→</i></button>
+    </div>
+  </header>
+  <div class="reel">
+    <div class="reel__track"><div class="reel__row reel__row--a">
+        <button class="shot" type="button" data-i="6"><img src="assets/img/install-113.webp" width="1200" height="900" loading="lazy" alt="两块滑动台面都拉出到尾门上方"></button>
+        <button class="shot" type="button" data-i="12"><img src="assets/img/install-119.webp" width="1200" height="900" loading="lazy" alt="从尾门方向看双抽屉"></button>
+        <button class="shot" type="button" data-i="1"><img src="assets/img/install-107.webp" width="1200" height="1600" loading="lazy" alt="厢式车里拉出的滑动台面抽屉"></button>
+        <button class="shot" type="button" data-i="13"><img src="assets/img/install-120.webp" width="1200" height="900" loading="lazy" alt="白色皮卡货箱里装满的双抽屉"></button>
+        <button class="shot" type="button" data-i="19"><img src="assets/img/install-126.webp" width="1200" height="900" loading="lazy" alt="红色皮卡里的双抽屉"></button>
+        <button class="shot" type="button" data-i="5"><img src="assets/img/install-112.webp" width="1200" height="900" loading="lazy" alt="车间里，货箱盖下的双抽屉"></button>
+    </div></div>
+    <div class="reel__track"><div class="reel__row reel__row--b">
+        <button class="shot" type="button" data-i="9"><img src="assets/img/install-116.webp" width="1200" height="900" loading="lazy" alt="米色皮卡货箱盖下的双抽屉"></button>
+        <button class="shot" type="button" data-i="15"><img src="assets/img/install-122.webp" width="1200" height="900" loading="lazy" alt="白色皮卡尾门后的双抽屉"></button>
+        <button class="shot" type="button" data-i="20"><img src="assets/img/install-127.webp" width="1200" height="1600" loading="lazy" alt="放下的尾门后的单抽屉"></button>
+        <button class="shot" type="button" data-i="8"><img src="assets/img/install-115.webp" width="1200" height="900" loading="lazy" alt="白色皮卡放下尾门后的双抽屉"></button>
+        <button class="shot" type="button" data-i="16"><img src="assets/img/install-123.webp" width="1200" height="900" loading="lazy" alt="从侧面看白色皮卡里的双抽屉"></button>
+        <button class="shot" type="button" data-i="4"><img src="assets/img/install-110.webp" width="1200" height="900" loading="lazy" alt="货箱盖下拉开的一个抽屉"></button>
+    </div></div>
+  </div>
+</section>
+
+<!-- DEALERS -->
+<section class="dealers wrap" id="dealers" aria-labelledby="dealers-h">
+  <header class="sec-head">
+    <p class="tag"><span>08</span>经销商</p>
+    <h2 id="dealers-h" class="head">二十四家经销商。</h2>
+    <p class="lead">零售咨询请联系你当地的经销商。他们卖什么，就装什么。</p>
+  </header>
+  <div class="chips" role="group" aria-label="按州查看经销商"><button type="button" data-state="all" aria-pressed="true">全部<span>24</span></button><button type="button" data-state="VIC" aria-pressed="false">VIC<span>08</span></button><button type="button" data-state="NSW" aria-pressed="false">NSW<span>08</span></button><button type="button" data-state="QLD" aria-pressed="false">QLD<span>03</span></button><button type="button" data-state="WA" aria-pressed="false">WA<span>02</span></button><button type="button" data-state="SA" aria-pressed="false">SA<span>02</span></button><button type="button" data-state="ACT" aria-pressed="false">ACT<span>01</span></button></div>
+  <table class="lineup">
+    <colgroup><col class="c-name"><col class="c-addr"><col class="c-tel"></colgroup>
+    <tbody data-state="VIC">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">维多利亚州<span>08</span></th></tr>
+      <tr><td>Bodyline Ute Accessories</td><td>3 Mallett Rd, Tullamarine 3043</td><td><a href="tel:+61393386455">(03) 9338 6455</a></td></tr>
+      <tr><td>Everything 4WD Cranbourne</td><td>3/280 S Gippsland Hwy, Cranbourne 3977</td><td><a href="tel:+61359955055">(03) 5995 5055</a></td></tr>
+      <tr><td>Everything 4WD Mitcham</td><td>474 Whitehorse Rd, Mitcham 3132</td><td><a href="tel:+61398745678">(03) 9874 5678</a></td></tr>
+      <tr><td>Extreme 4x4 Automotive</td><td>5 Dunlop Rd, Hoppers Crossing 3029</td><td><a href="tel:+61393690045">(03) 9369 0045</a></td></tr>
+      <tr><td>Mates 4x4 Pakenham</td><td>39 Commercial Dr, Pakenham 3810</td><td><a href="tel:+61359257799">(03) 5925 7799</a></td></tr>
+      <tr><td>Monster 4x4 Accessories</td><td>3/16 Melverton Dr, Hallam 3803</td><td><a href="tel:+61397937793">(03) 9793 7793</a></td></tr>
+      <tr><td>Mornington 4x4 &amp; Outdoor</td><td>199 Mornington Tyabb Rd, Mornington 3931</td><td><a href="tel:+61359297999">(03) 5929 7999</a></td></tr>
+      <tr><td>Statewide 4x4</td><td>11 Slater Parade, Keilor East 3033</td><td><a href="tel:+61394847838">(03) 9484 7838</a></td></tr>
+    </tbody>
+    <tbody data-state="NSW">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">新南威尔士州<span>08</span></th></tr>
+      <tr><td>Ballina Automotive and 4x4</td><td>24 Barlows Rd, Ballina 2478</td><td><a href="tel:+61266866062">(02) 6686 6062</a></td></tr>
+      <tr><td>Border Offroad 4x4 Accessories</td><td>3A Bennu Cct, Thurgoona 2640</td><td><a href="tel:+61260493050">(02) 6049 3050</a></td></tr>
+      <tr><td>Bossco Auto 4x4 Megastore</td><td>1/12 Bernera Rd, Prestons 2170</td><td><a href="tel:+61287296777">(02) 8729 6777</a></td></tr>
+      <tr><td>DC 4x4</td><td>24-26 Hollywood Dr, Lansvale 2166</td><td><a href="tel:+61297541795">(02) 9754 1795</a></td></tr>
+      <tr><td>Peter Warren Automotive</td><td>13 Hume Highway, Warwick Farm 2170</td><td><a href="tel:+61287775800">(02) 8777 5800</a></td></tr>
+      <tr><td>Ramped Up 4x4</td><td>2 Abel St, Jamisontown 2750</td><td><a href="tel:+61424446644">0424 446 644</a></td></tr>
+      <tr><td>Razorback Canopies</td><td>81 Riverstone Parade, Riverstone 2765</td><td><a href="tel:+61296277000">(02) 9627 7000</a></td></tr>
+      <tr><td>Tiger X All Auto Accessories</td><td>50/85-115 Alfred Rd, Chipping Norton 2170</td><td><a href="tel:+61426833998">0426 833 998</a></td></tr>
+    </tbody>
+    <tbody data-state="QLD">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">昆士兰州<span>03</span></th></tr>
+      <tr><td>Fourby’s 4WD Specialist</td><td>975 Ipswich Rd, Moorooka 4105</td><td><a href="tel:+61738922766">(07) 3892 2766</a></td></tr>
+      <tr><td>Peninsula 4x4 and Outdoor</td><td>222 Bruce Hwy Eastern Service Rd, Burpengary East 4505</td><td><a href="tel:+61738830972">(07) 3883 0972</a></td></tr>
+      <tr><td>Ute Mart</td><td>2/73 Lower West Burleigh Rd, Burleigh Waters 4220</td><td><a href="tel:+61755203804">(07) 5520 3804</a></td></tr>
+    </tbody>
+    <tbody data-state="WA">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">西澳大利亚州<span>02</span></th></tr>
+      <tr><td>Canopies WA</td><td>2/1956 Beach Rd, Malaga 6090</td><td><a href="tel:+61892482685">(08) 9248 2685</a></td></tr>
+      <tr><td>Delux 4x4 Accessories</td><td>9/16 Remisko Dr, Forrestdale 6112</td><td><a href="tel:+61456820368">0456 820 368</a></td></tr>
+    </tbody>
+    <tbody data-state="SA">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">南澳大利亚州<span>02</span></th></tr>
+      <tr><td>Base Automotive</td><td>498 North East Rd, Windsor Gardens 5087</td><td><a href="tel:+61882614004">(08) 8261 4004</a></td></tr>
+      <tr><td>Fourplay 4x4</td><td>314 Main North Rd, Prospect 5082</td><td><a href="tel:+61883441614">(08) 8344 1614</a></td></tr>
+    </tbody>
+    <tbody data-state="ACT">
+      <tr class="lineup__state"><th colspan="3" scope="rowgroup">澳大利亚首都领地<span>01</span></th></tr>
+      <tr><td>Action 4x4</td><td>64 Kembla St, Fyshwick 2609</td><td><a href="tel:+61261030500">(02) 6103 0500</a></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ENQUIRE -->
+<section class="enquire wrap" id="enquire" aria-labelledby="enquire-h">
+  <div class="enquire__intro">
+    <header class="sec-head sec-head--stack">
+      <p class="tag"><span>09</span>咨询</p>
+      <h2 id="enquire-h" class="head">来拿你的钥匙。</h2>
+      <p class="lead">告诉我们你的车型和想要的系统。如需申请成为经销商，请说明你的经营地点。我们在维多利亚州 Hallam 回复你。</p>
+    </header>
+    <dl class="enquire__direct">
+      <div><dt>邮箱</dt><dd><a href="mailto:admin@newayworks.com.au">admin@newayworks.com.au</a></dd></div>
+      <div><dt>电话</dt><dd><a href="tel:+61484600881">0484 600 881</a></dd></div>
+      <div><dt>工坊</dt><dd><a href="https://maps.app.goo.gl/nM9JZGHqPaPyjQ2j8" rel="noopener">Unit 22, 21-22 National Drive, Hallam VIC 3803</a></dd></div>
+    </dl>
+  </div>
+  <form class="form" id="enquiry" action="mailto:admin@newayworks.com.au" method="post" enctype="text/plain">
+    <div class="field"><label for="f-name">姓名</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+    <div class="field"><label for="f-email">邮箱</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+    <div class="field field--wide"><label for="f-ute">你的车型</label>
+      <select id="f-ute" name="ute">
+        <option value="">选择车型</option>
+        <option>Ford Ranger Next Gen, 2022 至今</option>
+        <option>Ford Ranger PX, 2012–2022</option>
+        <option>GWM Cannon, 2022 至今</option>
+        <option>Isuzu D-Max, 2020 至今</option>
+        <option>LDV T60, 2017 至今</option>
+        <option>Mazda BT-50, 2020 至今</option>
+        <option>Mitsubishi Triton MQ, 2015–2024</option>
+        <option>Mitsubishi Triton MV, 2024 至今</option>
+        <option>Nissan Navara NP300, 2015 至今</option>
+        <option>SsangYong Musso XLV, 2022 至今</option>
+        <option>Toyota Hilux A-Deck, 2015 至今</option>
+        <option>Toyota Hilux J-Deck, 2015 至今</option>
+        <option>Volkswagen Amarok, 2011–2023</option>
+        <option>Volkswagen Amarok, 2023 至今</option>
+        <option>其他车型</option>
+      </select>
+    </div>
+    <div class="field field--wide"><label for="f-msg">留言</label><textarea id="f-msg" name="message" rows="4" placeholder="想要哪套系统，以及需要我们了解的其他情况"></textarea></div>
+    <div class="form__end">
+      <button class="btn btn--solid" type="submit">发送咨询 <i aria-hidden="true">→</i></button>
+      <p>将打开你的邮件应用，并自动填好咨询内容。</p>
+    </div>
+  </form>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__cols wrap">
+    <div>
+      <p>Neway Works</p>
+      <p><a href="https://maps.app.goo.gl/nM9JZGHqPaPyjQ2j8" rel="noopener">Unit 22, 21-22 National Drive<br>Hallam VIC 3803</a></p>
+    </div>
+    <div>
+      <p>联系</p>
+      <p><a href="mailto:admin@newayworks.com.au">admin@newayworks.com.au</a><br><a href="tel:+61484600881">0484 600 881</a></p>
+    </div>
+    <div>
+      <p>关注</p>
+      <p><a href="https://www.facebook.com/profile.php?id=61562687346072" rel="noopener">Facebook</a><br><a href="https://www.instagram.com/newayworks_australia" rel="noopener">Instagram</a></p>
+    </div>
+    <div>
+      <p>网站</p>
+      <p><a href="#systems">系统</a><br><a href="#fit">适配车型</a><br><a href="#dealers">经销商</a></p>
+    </div>
+  </div>
+  <div class="foot__mark" aria-hidden="true">
+    <svg viewBox="0 0 1000 150" preserveAspectRatio="xMidYMid meet"><text x="500" y="122" text-anchor="middle" textLength="992" lengthAdjust="spacingAndGlyphs">Neway Works</text></svg>
+  </div>
+  <p class="foot__legal wrap"><span>© 2026 Newayworks 版权所有。</span><span><a href="https://cdn.shopify.com/s/files/1/0593/6588/4003/files/Terms_Conditions.pdf?v=1724289201" rel="noopener">条款与细则</a><a href="https://cdn.shopify.com/s/files/1/0593/6588/4003/files/NEWAY_WORKS_Website_Privacy_Policy.pdf?v=1724289201" rel="noopener">隐私政策</a></span></p>
+</footer>
+
+<!-- All installs -->
+<dialog class="box" id="box" aria-label="安装实拍照片">
+  <button class="box__close" type="button">关闭</button>
+  <button class="box__nav box__nav--prev" type="button" aria-label="上一张">←</button>
+  <img id="box-img" alt="">
+  <button class="box__nav box__nav--next" type="button" aria-label="下一张">→</button>
+  <p class="box__count" id="box-count"></p>
+</dialog>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/SplitText.min.js"></script>
+<script src="js/site.js?v=eeb64241"></script>
+<script src="js/switch.js?v=59c7c85c"></script><!-- preview only: palette switch -->
+<script src="/preview-bar.js" defer></script><!-- preview only: Pixdyne strip -->
+</body>
+</html>

@@ -1,0 +1,28 @@
+/* Version D: the catalogue and partner pages. Markup and behaviour are version A's;
+   the green brocade, fret bands and paper surfaces are this version's. */
+html.d .cab-head, html.d .p-hero { padding-top: clamp(40px, 6vw, 88px); }
+html.d .cat[aria-selected="true"] { background: var(--green) var(--pat-coin); }
+html.d .tools-row input[type="search"] { border: 1.5px solid var(--quiet); }
+html.d .tools-row input[type="search"], html.d .sheet input, html.d .sheet select, html.d .sheet textarea { background: var(--paper); }
+html.d .tools-row input[type="search"]:focus-visible { outline: 3px solid var(--green); outline-offset: 0; }
+html.d .chip[aria-pressed="true"] { background: var(--green); color: var(--on-green); }
+html.d .gran li .letter { color: var(--green); }
+html.d dialog.herb { background: var(--paper); }
+html.d .policy { background: var(--paper); }
+
+/* the page head: a full-bleed green field with the fret band along its foot */
+html.d .cab-head, html.d .p-hero {
+  margin-inline: calc(var(--m) * -1); padding: clamp(48px, 7vw, 104px) var(--m) 52px;
+  background: var(--pat-fret) repeat-x left bottom 16px, var(--green) var(--pat-coin); color: var(--on-green);
+}
+html.d .cab-head h1, html.d .p-hero h1 { font-size: clamp(48px, 7.6vw, 124px); line-height: 1.05; max-width: none; }
+html.d .cab-head .help, html.d .cab-head .help b, html.d .p-hero .lead { color: var(--on-green); }
+html.d .cab-head .help { color: var(--on-green-soft); }
+html.d .p-hero .steps li a { background: var(--paper); color: var(--ink); }
+html.d .p-hero .steps li a:hover { background: var(--white); }
+html.d .cats { margin-top: clamp(28px, 4vw, 48px); }
+html.d .p-hero { margin-inline: 0; }
+html.d .cab-head, html.d .p-hero { --focus: var(--paper); }
+html.d .chip { height: 44px; padding: 0 16px; }
+html.d .tools-row select { height: 44px; border: 1.5px solid var(--quiet); background: var(--paper); }
+html.d .p-hero { align-items: center; }

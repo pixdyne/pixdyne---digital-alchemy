@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 56" width="120" height="56">
+  <!-- Authored for version C: a printer's pointing hand (manicule), one ink, cuff at left, finger pointing right. -->
+  <g fill="#1f3a68">
+    <rect x="2" y="12" width="14" height="32" rx="2"/>
+    <rect x="18" y="14" width="5" height="28"/>
+    <path d="M25 14h22c4 0 7 2 9 4l2 2h52c5 0 8 3 8 6.5s-3 6.5-8 6.5H72c3 1 5 3.4 5 6.2 0 3-2.6 5.3-6 5.3h-2c2 1.2 3 3 3 4.8 0 3-2.6 5.2-6 5.2H25z"/>
+  </g>
+  <g fill="none" stroke="#efe9dc" stroke-width="2.2" stroke-linecap="round">
+    <path d="M58 33h12M56 44h12M33 22c4 2 8 2 12 0"/>
+  </g>
+</svg>

@@ -1,0 +1,104 @@
+/* Version C: the catalogue and partner pages, re-dressed as the handbill.
+   Markup and behaviour are version A's; wood type, rules and ink states are this world's. */
+
+/* ---------- the full bill (catalogue) ---------- */
+html.c .cab-head { padding-top: clamp(28px, 4vw, 56px); border-bottom: var(--rule); padding-bottom: 20px; }
+html.c .cab-head h1 { font: 900 clamp(64px, 9vw, 150px)/.88 var(--gothic); text-transform: uppercase; color: var(--red); letter-spacing: 0; text-shadow: 3px 2px 0 rgba(31, 58, 104, .3); }
+html.c .cab-head .title p { font-size: 20px; }
+html.c .cab-head .help { font-size: 17px; color: var(--black); }
+html.c .cab-head .help a { color: var(--blue); }
+
+html.c .cats { gap: 0; border: var(--rule); margin-top: 28px; }
+html.c .cat { background: transparent; color: var(--black); padding: 16px 22px; transition: background-color .12s, color .12s; }
+html.c .cat + .cat { border-left: var(--rule); }
+html.c .cat b { font: 900 clamp(26px, 2.6vw, 40px)/1 var(--gothic); text-transform: uppercase; }
+html.c .cat > span { font: 900 clamp(40px, 4vw, 64px)/.85 var(--gothic); color: var(--blue); }
+html.c .cat:hover { background: rgba(23, 20, 15, .05); }
+html.c .cat[aria-selected="true"] { background: var(--black); color: var(--stock); }
+html.c .cat[aria-selected="true"] > span { color: var(--stock); }
+
+html.c .tools-row input[type="search"] { background: transparent; border-bottom: 4px solid var(--black); font: 400 24px/1.2 var(--slab); height: 56px; padding: 0 4px; }
+html.c .tools-row input[type="search"]:focus { outline: none; border-bottom-color: var(--red); }
+html.c .chip { background: transparent; border: 2px solid var(--black); font: 800 17px/1 var(--gothic); text-transform: uppercase; letter-spacing: .08em; }
+html.c .chip:hover { background: rgba(23, 20, 15, .06); }
+html.c .chip[aria-pressed="true"] { background: var(--black); color: var(--stock); }
+html.c .tools-row select { background: transparent; border: 2px solid var(--black); font: 800 16px/1 var(--gothic); text-transform: uppercase; }
+html.c .result-line { font: 800 16px/1.2 var(--gothic); text-transform: uppercase; letter-spacing: .12em; color: var(--grey); }
+
+/* each herb is a boxed lot on the bill */
+html.c .specimens { gap: 0; border-top: var(--rule); border-left: var(--rule); }
+html.c .spec { border-right: var(--rule); border-bottom: var(--rule); padding: 10px 10px 14px; background: transparent; }
+html.c .spec .tile, html.c .spec .tile[class*="fill-"] { background: transparent; }
+html.c .spec .tile img { mix-blend-mode: multiply; }
+html.c .spec .nm b { font: 900 24px/1.05 var(--zh); color: var(--black); }
+html.c .spec.big .nm b { font-size: 40px; color: var(--red); }
+html.c .spec .nm em { font: 800 14px/1 var(--gothic); text-transform: uppercase; letter-spacing: .06em; color: var(--red-deep); }
+html.c .spec .py { font: 800 15px/1.2 var(--gothic); text-transform: uppercase; letter-spacing: .08em; color: var(--blue); }
+html.c .spec:hover { background: rgba(179, 38, 30, .05); }
+html.c .spec:hover .nm b { color: var(--red); }
+
+html.c .gran .intro .tile { background: transparent; }
+html.c .gran ol { border-top: var(--rule); }
+html.c .gran li { background: transparent !important; border-bottom: 2px solid var(--black); }
+html.c .gran li .gn { font: 800 21px/1.1 var(--gothic); text-transform: uppercase; letter-spacing: .03em; }
+html.c .gran li .letter { color: var(--red); font: 900 24px/1 var(--gothic); }
+html.c .gran li button { border: 2.5px solid var(--red); color: var(--red); width: 34px; height: 32px; font: 900 22px/1 var(--gothic); }
+html.c .gran li button:hover { background: var(--red); color: var(--stock); }
+html.c .beadgrid .spec { background: transparent; }
+html.c .beadgrid .spec .tile img { mix-blend-mode: normal; }
+
+html.c dialog.herb { background: var(--stock); border: var(--rule); }
+html.c .herb .tile { background: transparent !important; border-right: var(--rule); }
+html.c .herb .info h2 { font: 900 clamp(56px, 6vw, 96px)/1 var(--zh); color: var(--red); letter-spacing: .06em; }
+html.c .herb .info .py { font: 800 26px/1 var(--gothic); text-transform: uppercase; color: var(--blue); letter-spacing: .08em; }
+html.c .herb dt { font: 800 16px/1.4 var(--gothic); text-transform: uppercase; letter-spacing: .1em; color: var(--red-deep); }
+html.c .herb .info .close, html.c .herb .nav button { background: transparent; border: 2px solid var(--black); font: 800 16px/1 var(--gothic); text-transform: uppercase; }
+html.c .herb [data-dlg-ask] { color: var(--blue); }
+
+/* ---------- partners ---------- */
+html.c .p-hero h1 { font: 900 clamp(64px, 8vw, 132px)/.88 var(--gothic); text-transform: uppercase; color: var(--red); text-shadow: 3px 2px 0 rgba(31, 58, 104, .3); }
+html.c .p-hero .lead { font-size: 21px; }
+html.c .p-hero .pic { border: var(--rule); padding: 10px; }
+html.c .p-hero .pic img { mix-blend-mode: multiply; }
+html.c .steps li a { background: transparent; border: 2px solid var(--black); font: 800 18px/1 var(--gothic); text-transform: uppercase; letter-spacing: .06em; }
+html.c .steps li + li a::before { content: none; }
+html.c .types .h-sec, html.c .stock .h-sec, html.c .sheet-head h2 { font: 900 clamp(40px, 4.4vw, 64px)/.95 var(--gothic); text-transform: uppercase; }
+html.c .ptypes { gap: 0; border-top: var(--rule); }
+html.c .ptypes label { background: transparent; border-bottom: 2px solid var(--black); }
+html.c .ptypes label::before { border-radius: 0; border: 2.5px solid var(--black); background: transparent; }
+html.c .ptypes label:hover { background: rgba(23, 20, 15, .04); }
+html.c .ptypes .pt-name { font: 900 clamp(26px, 2.4vw, 34px)/1 var(--gothic); text-transform: uppercase; }
+html.c .ptypes .pt-d { color: var(--black); }
+html.c .ptypes input:checked + label { background: var(--black); color: var(--stock); }
+html.c .ptypes input:checked + label .pt-d { color: #d9d2c1; }
+html.c .ptypes input:checked + label::before { border-color: var(--stock); background: var(--red); }
+html.c .ptypes .pt-img img { mix-blend-mode: multiply; }
+html.c .ptypes input:checked + label .pt-img img { mix-blend-mode: normal; }
+html.c .policy { background: transparent; border: var(--rule); }
+html.c .policy-h { font: 900 30px/1 var(--gothic); text-transform: uppercase; }
+html.c .policy .figs div { background: transparent; border: 2px solid var(--black); }
+html.c .policy .figs b { font: 900 32px/1 var(--gothic); color: var(--red); }
+html.c .policy dt { font: 800 17px/1.3 var(--gothic); text-transform: uppercase; letter-spacing: .06em; color: var(--red-deep); }
+html.c .stock .ph { border: 2px solid var(--black); }
+html.c .stock img { mix-blend-mode: multiply; }
+html.c .stock figcaption b { font: 900 26px/1 var(--gothic); text-transform: uppercase; }
+html.c .stock .slip-list { display: block; aspect-ratio: 4 / 3; padding: 16px 20px; }
+html.c .stock .slip-list ol { list-style: none; margin: 0; padding: 0; border-top: var(--rule); }
+html.c .stock .slip-list li { font: 800 21px/1 var(--gothic); text-transform: uppercase; color: var(--blue); padding: 9px 0; border-bottom: 2px solid var(--black); }
+html.c .sheet-wrap .sheet { background: transparent; border: var(--rule); box-shadow: none; }
+html.c .sheet-head { border-bottom: var(--rule); padding-bottom: 14px; }
+html.c .f label, html.c .f .lab, html.c .f legend { font: 800 16px/1.2 var(--gothic); text-transform: uppercase; letter-spacing: .08em; }
+html.c .f input:not([type="checkbox"]), html.c .f select { background: transparent; border-bottom: 3px solid var(--black); font: 400 20px/1.2 var(--slab); }
+html.c .f input:focus, html.c .f select:focus { border-bottom-color: var(--red); outline: none; }
+html.c .boxes label { background: transparent; border: 2px solid var(--black); }
+html.c .f input[type="checkbox"] { accent-color: var(--red); }
+html.c .sig { background: transparent; border-bottom: 3px solid var(--black); }
+html.c .send .msg { color: var(--blue); }
+
+/* tablet and phone: the tabs stack, the hero column may shrink */
+html.c .p-hero .txt, html.c .cab-head .title { min-width: 0; }
+@media (max-width: 900px) {
+  html.c .cats { grid-template-columns: 1fr; }
+  html.c .cat + .cat { border-left: 0; border-top: var(--rule); }
+  html.c .cab-head .help { grid-column: 1 / -1; }
+}

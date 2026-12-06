@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 96" width="220" height="96">
+  <!-- Authored for version B: a rubber "received" stamp in vermilion. Not a sourced or generated raster. -->
+  <defs>
+    <filter id="ink" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.35" result="holes"/>
+      <feComposite in="SourceGraphic" in2="holes" operator="in"/>
+    </filter>
+  </defs>
+  <g filter="url(#ink)" fill="none" stroke="#C8321F" opacity=".9">
+    <rect x="4" y="4" width="212" height="88" rx="12" stroke-width="5"/>
+    <rect x="13" y="13" width="194" height="70" rx="7" stroke-width="2"/>
+    <g fill="#C8321F" stroke="none" font-family="'ZH Serif','Noto Serif SC','Songti SC',serif" text-anchor="middle">
+      <text x="110" y="50" font-size="30" font-weight="700" letter-spacing="10">已 收</text>
+      <text x="110" y="74" font-size="15" font-weight="700" letter-spacing="5">RECEIVED · ZHONGHUA</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,113 @@
+/* 仲华国药 motion layer: styles that only matter when GSAP is running.
+   Everything here degrades to the static page: no JS, no GSAP or reduced motion = plain layout. */
+
+/* ---------- the veil: intro seal on the home page, ink wipe between pages ---------- */
+.veil {
+  position: fixed; inset: 0; z-index: 200; pointer-events: none;
+  display: grid; place-items: center;
+  /* if the script never runs, the veil leaves by itself */
+  animation: veil-fallback .01s 2.6s forwards;
+}
+@keyframes veil-fallback { to { visibility: hidden; } }
+.veil.live { animation: none; }
+.veil-paper { position: absolute; inset: 0; background: var(--ground); }
+.veil[data-kind="wipe"] .veil-paper { background: var(--green); }
+.veil-seal { position: relative; width: clamp(120px, 14vw, 200px); height: auto; opacity: 0; }
+.veil[data-kind="wipe"] .veil-seal { opacity: .9; width: 72px; }
+.veil-ring {
+  position: absolute; width: clamp(120px, 14vw, 200px); aspect-ratio: 1; border-radius: 50%;
+  background: var(--seal); opacity: 0; transform: scale(.2);
+}
+.veil-word { position: absolute; bottom: 12vh; font-family: var(--brush); font-size: clamp(22px, 2.4vw, 34px); color: var(--ink); letter-spacing: .4em; opacity: 0; }
+html:not(.motion) .veil { display: none; }
+
+/* ---------- split text helpers ---------- */
+.sw { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+.sc { display: inline-block; will-change: transform; }
+
+/* ---------- hero: ink characters and floating herbs ---------- */
+.stage-text { position: relative; }
+.hero-ink {
+  position: absolute; top: clamp(24px, 6vh, 64px); right: clamp(24px, 4vw, 72px); z-index: 0;
+  writing-mode: vertical-rl; font-family: var(--brush); font-size: clamp(52px, 8vh, 100px); line-height: 1;
+  color: var(--ink); opacity: .9; letter-spacing: .06em; pointer-events: none; user-select: none;
+}
+.hero-ink .seal-mini { display: block; width: .42em; margin-top: .25em; margin-inline: auto; }
+.hero-copy { position: relative; z-index: 1; }
+.floaters { position: absolute; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+.floaters img { position: absolute; width: var(--w, 120px); height: auto; will-change: transform; }
+.stage-field .floaters { z-index: 0; }
+.stage-field > * { position: relative; z-index: 1; }
+.stage-field > .floaters { position: absolute; }
+
+/* ---------- 百草 marquee ---------- */
+.baicao { padding-block: clamp(80px, 10vw, 150px) 0; overflow: hidden; }
+.bc-row { display: flex; width: max-content; align-items: center; white-space: nowrap; will-change: transform; }
+.bc-row span { font-family: var(--brush); font-size: clamp(64px, 9vw, 150px); line-height: 1.15; color: var(--ink); padding-inline: .28em; }
+.bc-row span.red { color: var(--seal); }
+.bc-row img { height: clamp(70px, 8vw, 130px); width: auto; margin-inline: .4em; }
+.bc-row.r2 { margin-top: 8px; }
+.bc-row.r2 span { font-family: var(--serif); font-size: clamp(28px, 3vw, 48px); font-weight: 600; color: var(--soft); padding-inline: .6em; }
+.bc-cap { margin-top: 28px; display: flex; justify-content: space-between; gap: 24px; align-items: baseline; }
+.bc-cap p { max-width: 46ch; }
+
+/* ---------- heritage as a handscroll (手卷) ---------- */
+.roll { position: relative; margin-top: 56px; }
+.roll-paper { position: relative; background: #f1efe9; color: var(--ink); margin-inline: var(--m); }
+.roll-track { list-style: none; margin: 0; padding: 0; }
+.roll-panel { position: relative; padding: 40px clamp(24px, 4vw, 64px); display: grid; gap: 10px; }
+.roll-panel + .roll-panel { background: #eae7df; }
+.roll-panel .glyph { font-family: var(--brush); font-size: clamp(110px, 16vw, 240px); line-height: .9; color: var(--ink); }
+.roll-panel .when { font-family: var(--serif); font-weight: 600; font-size: var(--t2); color: var(--seal-text); }
+.roll-panel b { display: block; font-family: var(--serif); font-size: var(--t3); font-weight: 600; }
+.roll-panel .note { color: var(--soft); max-width: 34ch; }
+.roll-panel.now .stamp { position: absolute; right: clamp(24px, 4vw, 64px); top: 40px; width: clamp(110px, 10vw, 160px); transform: rotate(-6deg); }
+.rod { display: none; }
+
+@media (min-width: 900px) {
+  .gsap-on .roll.is-h { height: 100svh; margin-top: 0; display: flex; align-items: center; }
+  .gsap-on .roll.is-h .roll-paper { width: calc(100% - 2 * var(--m)); height: min(72svh, 640px); overflow: hidden; margin: 0 auto; }
+  .gsap-on .roll.is-h .roll-track { display: flex; height: 100%; width: max-content; }
+  .gsap-on .roll.is-h .roll-panel { width: clamp(420px, 38vw, 600px); height: 100%; align-content: center; padding-inline: clamp(40px, 4vw, 72px); }
+  .gsap-on .roll.is-h .roll-panel.first { width: clamp(420px, 42vw, 640px); }
+  .gsap-on .roll.is-h .rod {
+    display: block; position: absolute; top: 50%; width: 22px; height: min(80svh, 700px); transform: translateY(-50%);
+    background: #3a2618; z-index: 3;
+  }
+  .gsap-on .roll.is-h .rod::before, .gsap-on .roll.is-h .rod::after {
+    content: ""; position: absolute; left: -7px; width: 36px; height: 26px; background: #2a1a10;
+  }
+  .gsap-on .roll.is-h .rod::before { top: -20px; } .gsap-on .roll.is-h .rod::after { bottom: -20px; }
+  .gsap-on .roll.is-h .rod.l { left: calc(var(--m) - 11px); } .gsap-on .roll.is-h .rod.r { right: calc(var(--m) - 11px); }
+}
+
+/* brush calligraphy for the big characters: footer seal, drawer names, the herb dialog */
+.seal-row span, .drawer .zh-name, .herb .info h2 { font-family: var(--brush); font-weight: 400; }
+.drawer .zh-name { font-size: clamp(64px, 6.4vw, 110px); letter-spacing: .02em; }
+
+/* ---------- small interactive feedback ---------- */
+.btn { position: relative; overflow: hidden; }
+.btn .ink-dot { position: absolute; width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,.45); pointer-events: none; transform: translate(-50%, -50%) scale(0); }
+
+/* while GSAP runs it owns these transforms: CSS transitions on them would drag every frame behind */
+.gsap-on .specimen .tile, .gsap-on .specimen .tile img, .gsap-on .form-tile .tile, .gsap-on .run figure img,
+.gsap-on .stock img, .gsap-on .pt-img img, .gsap-on .mz-photo img, .gsap-on .seal-row span, .gsap-on .spec,
+.gsap-on .ptypes label { transition: none; }
+.gsap-on .specimen .tile { transition: background-color .5s var(--ease); }
+.gsap-on .btn { transition: background-color .18s; }
+
+/* while GSAP runs, it owns the entrances the CSS .rise system did before */
+.gsap-on .rise { opacity: 1; transform: none; transition: none; }
+.gsap-on .her-seal { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .veil { display: none; }
+  .floaters { display: none; }
+}
+main, .foot { overflow-x: clip; }
+@media (max-width: 899px) {
+  .stage-text > .floaters { display: none; }
+  .bc-cap { flex-direction: column; gap: 12px; }
+  .hero-ink { font-size: 64px; top: 16px; right: 16px; opacity: .14; }
+  .floaters img { --w: 72px; }
+}

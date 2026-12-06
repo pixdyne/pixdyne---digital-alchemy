@@ -28,10 +28,34 @@ const nextConfig: NextConfig = {
           { key: 'Service-Worker-Allowed', value: '/' },
         ],
       },
+      // Client redesign previews served as static files from /public. They
+      // are shown to clients by link only and must stay out of search.
+      {
+        source: '/:preview(zhmedicine|newayworks)/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
     ]
   },
   async redirects() {
     return [
+      // Static previews in /public: Next.js does not serve index.html for a
+      // folder URL, so send the folder to its entry page. Temporary (307),
+      // because the previews are not permanent addresses.
+      {
+        source: '/zhmedicine',
+        destination: '/zhmedicine/g/index.html',
+        permanent: false,
+      },
+      {
+        source: '/newayworks',
+        destination: '/newayworks/index.html',
+        permanent: false,
+      },
+      {
+        source: '/newayworks/v2',
+        destination: '/newayworks/v2/index.html',
+        permanent: false,
+      },
       // Blog post renamed to drop the engineer-only stack name from the slug
       // (CLAUDE.md §6 rule 10 / §14.7). 301 preserves any existing links.
       {
