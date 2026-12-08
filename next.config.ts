@@ -31,7 +31,7 @@ const nextConfig: NextConfig = {
       // Client redesign previews served as static files from /public. They
       // are shown to clients by link only and must stay out of search.
       {
-        source: '/:preview(zhmedicine|newayworks)/:path*',
+        source: '/:preview(zhmedicine|newayworks|autoboys)/:path*',
         headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
       },
     ]
@@ -54,6 +54,22 @@ const nextConfig: NextConfig = {
       {
         source: '/newayworks/v2',
         destination: '/newayworks/v2/index.html',
+        permanent: false,
+      },
+      {
+        source: '/autoboys',
+        destination: '/autoboys/index.html',
+        permanent: false,
+      },
+      {
+        source: '/autoboys/:v(c|d|e)',
+        destination: '/autoboys/:v/index.html',
+        permanent: false,
+      },
+      {
+        source:
+          '/autoboys/:v(c|d|e)/:page(logbook-services|car-diagnostic|car-repair|rwc)',
+        destination: '/autoboys/:v/:page/index.html',
         permanent: false,
       },
       // Blog post renamed to drop the engineer-only stack name from the slug
