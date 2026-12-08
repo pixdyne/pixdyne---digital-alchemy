@@ -273,10 +273,3 @@ div.rowi > p { max-width: 60em; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
-/* Home: one bar across the top in the same finish as the tools on the right, so wordmark and tools sit in it together */
-.hd--home::before { content: ''; position: fixed; inset: 0 0 auto 0; height: 76px; z-index: -1; background: color-mix(in srgb, var(--bg) 80%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line, rgba(255, 255, 255, 0.12)); pointer-events: none; transition: background .4s, opacity .45s; }
-.hd--home .hd__logo { color: var(--fg); }
-@media (max-width: 760px) { .hd--home::before { height: 64px; } }
-/* Once the page is scrolled the bar lets go: wordmark top left, tools in their own box top right */
-.hd--home:has(.hd__tools.is-solid)::before { opacity: 0; }
-.hd--home:has(.hd__tools.is-solid) .hd__logo:not(.is-past) { color: #fff; }
